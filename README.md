@@ -1,4 +1,4 @@
-﻿# curiosidade-viral
+# curiosidade-viral
 
 <div align="center">
   <img src="capa/logo.svg" alt="Arckhé AI" height="48" />
@@ -6,7 +6,7 @@
 </div>
 
 
-[![Curiosidade viral](guia/assets/banner.jpg)](https://inematds.github.io/curiosidade-viral/guia/)
+[![Curiosidade viral](guia/assets/banner.jpg)](https://linnoff88-dev.github.io/
 
 **ðŸ‡§ðŸ‡· [PortuguÃªs](README.md) Â· ðŸ‡ºðŸ‡¸ [English](README.en.md) Â· ðŸ‡ªðŸ‡¸ [EspaÃ±ol](README.es.md)**
 
@@ -14,7 +14,7 @@
 
 O curiosidade-viral Ã© um kit (uma "skill" para o Claude Code ou o Codex) que faz reels verticais de curiosidade sem aparecer ninguÃ©m: uma voz explica e a tela mostra, de perto, um objeto do dia a dia. Serve para quem quer criar uma conta de conteÃºdo curto sem gravar e sem editar. O kit confere o gancho antes de gastar, pede a sua aprovaÃ§Ã£o num storyboard, grava a voz no seu computador e monta o vÃ­deo em cÃ³digo. Traz tambÃ©m dois agentes que leem mensagens e nÃºmeros de anÃºncios e sÃ³ propÃµem. Precisa de Node.js, ffmpeg, Python e o Claude Code ou o Codex.
 
-ðŸ“– Guia completo: **https://inematds.github.io/curiosidade-viral/guia/**
+ðŸ“– Guia completo: **https://linnoff88-dev.github.io/
 
 ðŸŽ¬ VÃ­deo: **https://www.youtube.com/watch?v=TvcCIu0Rysk** Â· Short: https://youtube.com/shorts/bozJZre8N6U
 
@@ -37,7 +37,7 @@ Clic cuida dos anÃºncios com 4 regras escritas em cÃ³digo) e o **link etique
 | `ferramentas/` | `novo.py`, `gancho_check.py` (verificador), `storyboard.py`, `voz.py` (voz local presa Ã  palavra), `montar.py`, `mezcla.py`, `preparar.py` |
 | `motor/` | base do render (HyperFrames + Three.js), fontes locais |
 | `agentes/` | `curio.md` + `curio_triagem.py`, `clic.md` + `clic_regras.py`, `link.py`, exemplos |
-| `exemplos/geladeira/` | o reel de demonstraÃ§Ã£o, do roteiro Ã  pÃ¡gina do reel (MP4 em [Releases](https://github.com/inematds/curiosidade-viral/releases/tag/video-v1.0.0)) |
+| `exemplos/geladeira/` | o reel de demonstraÃ§Ã£o, do roteiro Ã  pÃ¡gina do reel (MP4 em [Releases](https://github.com/linnoff88-dev/curiosidade-viral/releases/tag/video-v1.0.0)) |
 | `docs/caso-e-metodo.md` | o caso real (uma semana, conta do zero) e o que ele ensina |
 | `testes/` | `python3 -m unittest discover -s testes` |
 
@@ -68,7 +68,7 @@ Clic cuida dos anÃºncios com 4 regras escritas em cÃ³digo) e o **link etique
 ## Instalar
 
 ```bash
-git clone https://github.com/inematds/curiosidade-viral.git
+git clone https://github.com/linnoff88-dev/curiosidade-viral.git
 cd curiosidade-viral
 bash instalar.sh
 ```
@@ -76,7 +76,7 @@ bash instalar.sh
 Precisa de Node.js 22+, ffmpeg e Python 3 com numpy (Ubuntu/Debian: `sudo apt install python3-numpy`; Mac: `python3 -m pip install numpy`).
 
 **Voz local (opcional, precisa de GPU NVIDIA):** o `voz.py` usa o Chatterbox (clona a sua voz a partir de 10â€“20 s de Ã¡udio) e o
-Whisper (tempo de cada palavra). Aponte onde estÃ£o: `CHATTERBOX_PYTHON` (python do ambiente do Chatterbox), `INEMAVOX_DIR`
+Whisper (tempo de cada palavra). Aponte onde estÃ£o: `CHATTERBOX_PYTHON` (python do ambiente do Chatterbox), `ARCKHÉVOX_DIR`
 (pasta com o venv do Whisper) e `VC_VOZ=/caminho/sua-voz.wav`. Sem GPU, pule a voz: `montar.py --sem-voz` faz o reel com legenda e mÃºsica.
 
 Nada aqui chama API paga.
@@ -92,7 +92,7 @@ Nada aqui chama API paga.
 
 Os nÃºmeros do caso sÃ£o de uma semana e nÃ£o sÃ£o promessa de resultado.
 
-LicenÃ§a MIT Â· INEMA Â· https://inema.club
+LicenÃ§a MIT Â· ARCKHÉ Â· https://ARCKHÉ AI
 
 ---
 

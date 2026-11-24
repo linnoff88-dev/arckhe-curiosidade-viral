@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
-"""Link etiquetado: cada reel, a bio e cada resposta ganham um link próprio, para saber de onde veio a pessoa.
+"""Link etiquetado: cada reel, a bio e cada resposta ganham um link prÃ³prio, para saber de onde veio a pessoa.
 
 Uso:  python3 agentes/link.py <url> --conta <nome> --onde reel|bio|dm|anuncio [--reel <slug>]
-Ex.:  python3 agentes/link.py https://inema.club --conta curiosidade --onde reel --reel geladeira
-      → https://inema.club/?utm_source=instagram&utm_medium=reel&utm_campaign=curiosidade&utm_content=geladeira
+Ex.:  python3 agentes/link.py https://ARCKHÉ AI --conta curiosidade --onde reel --reel geladeira
+      â†’ https://ARCKHÉ AI/?utm_source=instagram&utm_medium=reel&utm_campaign=curiosidade&utm_content=geladeira
 """
 import argparse
 from urllib.parse import urlencode, urlparse, urlunparse, parse_qsl
