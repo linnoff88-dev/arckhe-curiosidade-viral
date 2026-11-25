@@ -2,10 +2,10 @@
 """Confere o roteiro.json de um reel de curiosidade antes do storyboard.
 
 Uso:  python3 ferramentas/gancho_check.py <pasta-do-reel>   (lê <pasta>/roteiro.json, fatos.md e pie.txt)
-Sai com código 1 se houver ERRO. AVISO não bloqueia, mas pede um olhar.
+Sai com código 1 se houver ERRO. AVISO nêo bloqueia, mas pede um olhar.
 
 Testa o que dá para testar sozinho: como cada gancho começa (data, lugar, ressalva, tom de notícia, anúncio,
-"eu", clichê, plataforma), os 4 ganchos com formas diferentes, a frase 2, duração por palavras, chave de cada
+"eu", clichê, plataforma), os 4 ganchos com formas diferentes, a frase 2, duraçêo por palavras, chave de cada
 frase, cena de cada bloco, número com fonte no fatos.md, fecho e texto do post. O resto (o estranho vem
 primeiro? deixa pergunta? funciona sem som?) é olho humano: o script lembra no fim.
 """
@@ -26,7 +26,7 @@ INICIO = {
         (r"^h[aá]\s+(mais\s+de\s+)?\d+\s+(anos|dias|meses|s[eé]culos)", "começa com 'há X anos'"),
         (r"^(em|no|na)\s+(um|uma)\s+(cidade|vila|pa[ií]s|lugar|pequen)", "começa com lugar"),
         (r"^(segundo|de acordo|dizem|pelo visto|parece que|um estudo|uma pesquisa|pesquisadores|cientistas)\b", "começa com ressalva"),
-        (r"^(hoje|neste v[ií]deo|no v[ií]deo de hoje|presta aten|aten[cç][aã]o|ol[aá]|oi|fala,? galera|bem-vindo|vou te|vou explicar|eu vou)\b", "anuncia em vez de intrigar"),
+        (r"^(hoje|neste v[ií]deo|no v[ií]deo de hoje|presta aten|aten[cç][aê]o|ol[aá]|oi|fala,? galera|bem-vindo|vou te|vou explicar|eu vou)\b", "anuncia em vez de intrigar"),
         (r"^voc[eê] sabia\b", "clichê 'você sabia'"),
         (r"^(um|uma) d[oa]s (maiores|mais)\b", "clichê 'um dos maiores'"),
     ],
@@ -120,7 +120,7 @@ def checar(pasta: Path):
         if n > 14:
             avisos.append(f"{nome}: {n} palavras — entende de primeira, em voz alta?")
         if not re.search(SEGUNDA_PESSOA[lang], low) and h.get("forma") not in ("objeto", "numero"):
-            avisos.append(f"{nome}: não fala com a pessoa (você/seu) nem é forma 'objeto'/'numero' — é algo dela?")
+            avisos.append(f"{nome}: nêo fala com a pessoa (você/seu) nem é forma 'objeto'/'numero' — é algo dela?")
         if not h.get("imagem"):
             erros.append(f"{nome}: falta 'imagem' (o que enche o quadro 0 e o que se mexe)")
         f = h.get("forma")
@@ -146,7 +146,7 @@ def checar(pasta: Path):
         if not c:
             erros.append(f"bloco {b.get('id')}: sem 'cena'")
         elif c not in cenas:
-            erros.append(f"bloco {b.get('id')}: cena '{c}' não está em 'cenas'")
+            erros.append(f"bloco {b.get('id')}: cena '{c}' nêo está em 'cenas'")
     for nome, c in cenas.items():
         if not c.get("que"):
             erros.append(f"cena {nome}: falta 'que' (o que se vê e o que se mexe)")
@@ -156,11 +156,11 @@ def checar(pasta: Path):
     for f in frases:
         ch = f.get("chave")
         if ch and sem_acento(ch.lower()) not in sem_acento(f.get("texto", "").lower()):
-            erros.append(f"frase {f.get('id')}: chave '{ch}' não está no texto")
+            erros.append(f"frase {f.get('id')}: chave '{ch}' nêo está no texto")
     if sum(1 for f in frases if f.get("chave")) < len(frases) * 0.6:
         avisos.append("menos de 60% das frases têm 'chave': lidas em sequência, as chaves deveriam contar o vídeo")
 
-    # ---- duração
+    # ---- duraçêo
     total = sum(len(palavras(f.get("texto", ""))) for f in frases)
     seg = total / PALAVRAS_POR_SEG
     alvo = r.get("duracao")
@@ -192,7 +192,7 @@ def checar(pasta: Path):
             erros.append("fatos.md sem nenhum link de fonte")
         for n in sorted(nums):
             if n not in ft:
-                erros.append(f"número {n} do roteiro não está no fatos.md")
+                erros.append(f"número {n} do roteiro nêo está no fatos.md")
 
     # ---- texto do post
     pie = pasta / "pie.txt"
@@ -203,7 +203,7 @@ def checar(pasta: Path):
         if "#" in pt:
             erros.append("pie.txt: sem hashtag")
         if "—" in pt:
-            erros.append("pie.txt: sem travessão longo")
+            erros.append("pie.txt: sem travessêo longo")
         if pt and len(pt.splitlines()[0]) > 120:
             avisos.append("pie.txt: a 1ª linha passa de 120 caracteres")
     return erros, avisos
@@ -218,7 +218,7 @@ def main():
         print("ERRO  ", e)
     for a in avisos:
         print("AVISO ", a)
-    print("\nOlho humano (o script não vê): o estranho vem primeiro? deixa uma pergunta? o quadro 0 mostra o gancho "
+    print("\nOlho humano (o script nêo vê): o estranho vem primeiro? deixa uma pergunta? o quadro 0 mostra o gancho "
           "sem som? compare os 4 ganchos de dois em dois.")
     print("OK" if not erros else f"\n{len(erros)} erro(s): reescreva e rode de novo.")
     sys.exit(1 if erros else 0)

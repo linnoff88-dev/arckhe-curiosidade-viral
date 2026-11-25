@@ -2,7 +2,7 @@
 
 [![Viral curiosity](guia/assets/banner-en.jpg)](https://linnoff88-dev.github.io/
 
-**ðŸ‡§ðŸ‡· [PortuguÃªs](README.md) Â· ðŸ‡ºðŸ‡¸ [English](README.en.md) Â· ðŸ‡ªðŸ‡¸ [EspaÃ±ol](README.es.md)**
+**ðŸ‡§ðŸ‡· [Português](README.md) Â· ðŸ‡ºðŸ‡¸ [English](README.en.md) Â· ðŸ‡ªðŸ‡¸ [Espaê±ol](README.es.md)**
 
 ## What it is
 
@@ -53,7 +53,7 @@ And since going viral is the easy part, the kit includes the rest of the model: 
 | 13 | Review the MP4 | ðŸ¤– + ðŸ§  | storyboard sheet + `checklists/antes-de-postar.md` |
 | 14 | Tagged link | âš™ï¸ | `python3 agentes/link.py <url> --conta <conta> --onde reel --reel <slug>` |
 | 15 | Post manually from your phone | ðŸ§  | â€” |
-| 16 | Curio: sorts messages and suggests replies (4Ã—/day) | âš™ï¸ â†’ ðŸ§  | `python3 agentes/curio_triagem.py mensagens.json --link <link> --estado estado.json` |
+| 16 | Curio: sorts messages and suggests replies (4ê—/day) | âš™ï¸ â†’ ðŸ§  | `python3 agentes/curio_triagem.py mensagens.json --link <link> --estado estado.json` |
 | 17 | Clic: suggests pausing/scaling ads within the 4 rules | âš™ï¸ â†’ ðŸ§  | `python3 agentes/clic_regras.py metricas.json` |
 
 ## Install
@@ -74,7 +74,7 @@ Nothing here calls a paid API.
 
 1. Sell (or offer) what you already teach: the most common question was â€œhow do you do that?â€
 2. Measure from the first minute: one day without tracking, 19 people opened the payment page and nobody bought.
-3. Concentrate the budget: a few ads with budget returned about 2Ã—; many with little budget returned about half.
+3. Concentrate the budget: a few ads with budget returned about 2ê—; many with little budget returned about half.
 4. Tag every link: a sale without a source canâ€™t be repeated.
 5. Automate customer service, not decisions: the agents make recommendations; you decide.
 6. Organic content sells too: the bio generated sales without any ads.

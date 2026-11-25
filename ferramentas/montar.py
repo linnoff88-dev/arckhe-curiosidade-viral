@@ -6,7 +6,7 @@ Lê DIR/roteiro.json (campos opcionais "tela" e "destaques") e DIR/voz/<id>/tiem
 Escreve DIR/js/tempos.js com:
   ATRASO, FIM, BLOCOS {b0: {ini, fim}}, FRASES {id: {ini, fim}}, LEG [{ini, fim, txt, quente}]
 Tudo em segundos do VÍDEO (a voz começa em ATRASO). A legenda vem pronta: grupos de 1 a 3 palavras,
-quebra na pontuação, números falados viram algarismos ("doze" → "12") pelo campo "tela" do roteiro.
+quebra na pontuaçêo, números falados viram algarismos ("doze" → "12") pelo campo "tela" do roteiro.
 """
 import argparse
 import json
@@ -93,13 +93,13 @@ def main():
                 toks.append({"txt": w["texto"].strip(), "ini": w["inicio"], "fim": w["fin"],
                              "q": e_chave or norm(w["texto"]) in quentes or bool(re.search(r"\d", w["texto"]))})
                 i += 1
-        # 2) grupos de até N palavras, quebrando depois de pontuação
+        # 2) grupos de até N palavras, quebrando depois de pontuaçêo
         g = []
         for j, t in enumerate(toks):
             g.append(t)
             prox = toks[j + 1] if j + 1 < len(toks) else None
             fecha = bool(re.search(r"[.,!?;:]$", t["txt"]))
-            # não deixa uma palavra sozinha no fim da frase: ela entra no grupo atual (até max+1)
+            # nêo deixa uma palavra sozinha no fim da frase: ela entra no grupo atual (até max+1)
             orfa = prox is not None and re.search(r"[.,!?;:]$", prox["txt"]) and len(g) == a.max
             if fecha or (len(g) >= a.max and not orfa) or len(g) > a.max:
                 leg.append(g); g = []
@@ -116,12 +116,12 @@ def main():
     fim = round(tm["duracion"] + off + a.cauda, 2)
     js = P / "js" / "tempos.js"
     js.parent.mkdir(exist_ok=True)
-    js.write_text("// Gerado por ferramentas/montar.py a partir da voz. Não editar à mão.\n"
+    js.write_text("// Gerado por ferramentas/montar.py a partir da voz. Nêo editar à mêo.\n"
                   f"export const ATRASO = {off};\nexport const FIM = {fim};\n"
                   f"export const BLOCOS = {json.dumps(blocos)};\nexport const FRASES = {json.dumps(frases)};\n"
                   f"export const LEG = {json.dumps(out, ensure_ascii=False)};\n"
                   f"export const PAL = {json.dumps(pal, ensure_ascii=False)};\n"
-                  "// hora em que a palavra w (sem acento de pontuação, minúscula) é dita na frase f\n"
+                  "// hora em que a palavra w (sem acento de pontuaçêo, minúscula) é dita na frase f\n"
                   "export const palavra = (f, w, qual = 'ini') => { const x = PAL.find((p) => p.f === f && p.w.startsWith(w)); if (!x) { console.warn('palavra', f, w); return FRASES[f] ? FRASES[f].ini : 0; } return x[qual]; };\n")
     print(f"tempos.js: {len(out)} grupos de legenda, fim {fim}s")
 

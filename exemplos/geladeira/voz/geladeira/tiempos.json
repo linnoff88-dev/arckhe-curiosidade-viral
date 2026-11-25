@@ -51,14 +51,14 @@
   {
    "id": "f1",
    "bloque": "b1",
-   "texto": "E abrir a porta não refresca: esquenta mais.",
+   "texto": "E abrir a porta nêo refresca: esquenta mais.",
    "inicio": 3.14,
    "fin": 6.22
   },
   {
    "id": "f2",
    "bloque": "b2",
-   "texto": "Porque a geladeira não fabrica frio.",
+   "texto": "Porque a geladeira nêo fabrica frio.",
    "inicio": 6.7,
    "fin": 8.98
   },
@@ -174,7 +174,7 @@
    "frase": "f1"
   },
   {
-   "texto": "não",
+   "texto": "nêo",
    "inicio": 4.04,
    "fin": 4.54,
    "frase": "f1"
@@ -216,7 +216,7 @@
    "frase": "f2"
   },
   {
-   "texto": "não",
+   "texto": "nêo",
    "inicio": 7.82,
    "fin": 7.98,
    "frase": "f2"

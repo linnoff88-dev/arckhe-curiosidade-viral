@@ -2,7 +2,7 @@
 """Cria a pasta de um reel novo com roteiro.json, fatos.md e pie.txt para preencher.
 
 Uso:  python3 ferramentas/novo.py <slug> ["pergunta do reel"] [--duracao 30] [--idioma pt]
-Cria exemplos/<slug>/ (não sobrescreve pasta que já existe).
+Cria exemplos/<slug>/ (nêo sobrescreve pasta que já existe).
 """
 import argparse
 import json
@@ -21,7 +21,7 @@ def main():
     a = ap.parse_args()
     p = RAIZ / "exemplos" / a.slug
     if p.exists():
-        sys.exit(f"{p} já existe: não sobrescrevo")
+        sys.exit(f"{p} já existe: nêo sobrescrevo")
     p.mkdir(parents=True)
     pref = RAIZ / "preferencias.md"
     fecho = "Manda para quem sempre te pergunta isso."

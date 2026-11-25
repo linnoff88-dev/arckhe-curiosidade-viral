@@ -1,8 +1,8 @@
-"""Ajudante do voz.py â€” roda no Python do ARCKHÉvox (faster-whisper + soundfile).
+"""Ajudante do voz.py ê¢â¬â roda no Python do ARCKHêvox (faster-whisper + soundfile).
 Uso: python _align.py <pedido.json> <saida.json>
 pedido = {"lang": "pt", "segs": [{"wav": ..., "text": ...}, ...]}
-Para cada frase: corta o silÃªncio da ponta, transcreve com tempo por palavra e mede a semelhanÃ§a com o texto.
-SaÃ­da = {"segs": [{"wav": <cortado>, "dur": s, "words": [[w, a, b]], "heard": "...", "sim": 0..1}]}"""
+Para cada frase: corta o silêÂªncio da ponta, transcreve com tempo por palavra e mede a semelhanêÂ§a com o texto.
+SaêÂ­da = {"segs": [{"wav": <cortado>, "dur": s, "words": [[w, a, b]], "heard": "...", "sim": 0..1}]}"""
 import sys, json, re, difflib, unicodedata, fcntl
 import numpy as np, soundfile as sf
 
@@ -28,7 +28,7 @@ def trim(path):
     return out, len(a) / sr
 
 
-# Um Whisper por vez na mÃ¡quina (mesmo lock do explicavideos: GPU dividida).
+# Um Whisper por vez na mêÂ¡quina (mesmo lock do explicavideos: GPU dividida).
 with open("/tmp/explicavideos-whisper.lock", "w") as lock:
     fcntl.flock(lock, fcntl.LOCK_EX)
     from faster_whisper import WhisperModel
@@ -40,7 +40,7 @@ with open("/tmp/explicavideos-whisper.lock", "w") as lock:
     for sg in req["segs"]:
         wav, dur = trim(sg["wav"])
         segs, _ = model.transcribe(wav, language=req.get("lang", "pt"), word_timestamps=True,
-                                   condition_on_previous_text=False, initial_prompt=req.get("prompt", "ARCKHÉ, Nei Maldaner."))
+                                   condition_on_previous_text=False, initial_prompt=req.get("prompt", "ARCKHê, Nei Maldaner."))
         heard = [(w.word.strip(), float(w.start), float(w.end)) for s in segs for w in (s.words or []) if w.word.strip()]
         want = sg["text"].split()
         a, b = [norm(w) for w in want], [norm(h[0]) for h in heard]

@@ -9,5 +9,5 @@
 - [ ] Nada importante na faixa de baixo nem na da direita (botões da rede).
 - [ ] Números da tela = voz = `fatos.md`.
 - [ ] `pie.txt`: 1ª linha engancha; sem hashtag; link etiquetado na bio (`agentes/link.py --onde bio`).
-- [ ] Postar à mão, pelo celular.
-- [ ] Cada reel ensina uma coisa nova: o formato repete, o assunto e a pesquisa não.
+- [ ] Postar à mêo, pelo celular.
+- [ ] Cada reel ensina uma coisa nova: o formato repete, o assunto e a pesquisa nêo.

@@ -5,7 +5,7 @@ set -euo pipefail
 AQUI="$(cd "$(dirname "$0")" && pwd)"
 for d in "$HOME/.claude/skills" "$HOME/.agents/skills"; do
   mkdir -p "$d"
-  if [ -e "$d/curiosidade-viral" ] && [ ! -L "$d/curiosidade-viral" ]; then echo "  · $d/curiosidade-viral já existe (não mexi)"; continue; fi
+  if [ -e "$d/curiosidade-viral" ] && [ ! -L "$d/curiosidade-viral" ]; then echo "  · $d/curiosidade-viral já existe (nêo mexi)"; continue; fi
   ln -sfn "$AQUI" "$d/curiosidade-viral" && echo "  ✓ skill em $d/curiosidade-viral"
 done
 command -v node >/dev/null || { echo "Falta Node.js 22+ (https://nodejs.org)"; exit 1; }

@@ -1,9 +1,9 @@
-"""Deixa um reel pronto para o HyperFrames: copia o motor, acerta a duração e monta o som final.
+"""Deixa um reel pronto para o HyperFrames: copia o motor, acerta a duraçêo e monta o som final.
 
 Uso:  python3 preparar.py --projeto exemplos/<id>
 
 1. Copia ../../motor para DIR/motor (cada reel fica completo na própria pasta).
-2. Lê FIM e ATRASO de DIR/js/tempos.js e grava a duração no index.html (onde houver __FIM__ ou a duração antiga).
+2. Lê FIM e ATRASO de DIR/js/tempos.js e grava a duraçêo no index.html (onde houver __FIM__ ou a duraçêo antiga).
 3. Som final DIR/audio/<id>/final.wav: a mezcla.wav atrasada ATRASO s, com silêncio até FIM e saída suave.
 """
 import argparse
@@ -37,7 +37,7 @@ def main():
     subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-i", str(src), "-af",
                     f"adelay={ms}|{ms},apad=whole_dur={fim},afade=t=out:st={fim - 1.2:.2f}:d=1.2,atrim=0:{fim}",
                     "-ar", "48000", str(dst)], check=True)
-    print(f"{P.name}: motor copiado, duração {fim}s, som {dst.relative_to(P)}")
+    print(f"{P.name}: motor copiado, duraçêo {fim}s, som {dst.relative_to(P)}")
 
 
 if __name__ == "__main__":

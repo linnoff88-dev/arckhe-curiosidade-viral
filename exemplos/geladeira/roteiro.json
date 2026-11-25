@@ -27,7 +27,7 @@
   {
    "texto": "Se a sua geladeira faz frio, por que a porta aberta esquenta a cozinha?",
    "forma": "pergunta",
-   "imagem": "a geladeira aberta de frente, névoa fria saindo, e um ponto de interrogação desenhado em laranja atrás dela"
+   "imagem": "a geladeira aberta de frente, névoa fria saindo, e um ponto de interrogaçêo desenhado em laranja atrás dela"
   }
  ],
  "fecho": "Manda para quem deixa a porta da geladeira aberta.",
@@ -38,10 +38,10 @@
    {"id": "g", "texto": "Sua geladeira esquenta a sua cozinha.", "chave": "esquenta"}
   ]},
   {"id": "b1", "cena": "porta", "frases": [
-   {"id": "f1", "texto": "E abrir a porta não refresca: esquenta mais.", "chave": "esquenta"}
+   {"id": "f1", "texto": "E abrir a porta nêo refresca: esquenta mais.", "chave": "esquenta"}
   ]},
   {"id": "b2", "cena": "dentro", "frases": [
-   {"id": "f2", "texto": "Porque a geladeira não fabrica frio.", "chave": "frio"},
+   {"id": "f2", "texto": "Porque a geladeira nêo fabrica frio.", "chave": "frio"},
    {"id": "f3", "texto": "Ela tira o calor de dentro e leva para fora.", "chave": "calor"}
   ]},
   {"id": "b3", "cena": "grade", "frases": [

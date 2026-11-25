@@ -21,13 +21,13 @@ def roteiro_bom():
         "gancho": {"texto": "Sua geladeira esquenta a sua cozinha.", "forma": "contrario", "imagem": "geladeira"},
         "reserva": [
             {"texto": "A sua geladeira tem um radiador nas costas.", "forma": "objeto", "imagem": "grade"},
-            {"texto": "Trinta e cinco graus atrÃ¡s da sua geladeira.", "forma": "numero", "imagem": "termÃ´metro"},
-            {"texto": "JÃ¡ pÃ´s a mÃ£o atrÃ¡s da sua geladeira?", "forma": "pergunta", "imagem": "mÃ£o"},
+            {"texto": "Trinta e cinco graus atrás da sua geladeira.", "forma": "numero", "imagem": "termômetro"},
+            {"texto": "Já pôs a mêo atrás da sua geladeira?", "forma": "pergunta", "imagem": "mêo"},
         ],
         "fecho": "Manda para quem deixa a porta aberta.",
         "blocos": [
             {"id": "b0", "cena": "gancho", "frases": [{"id": "g", "texto": "Sua geladeira esquenta a sua cozinha.", "chave": "esquenta"}]},
-            {"id": "b1", "cena": "grade", "frases": [{"id": "f1", "texto": "E nÃ£o, nÃ£o Ã© a luz de dentro.", "chave": "luz"}]},
+            {"id": "b1", "cena": "grade", "frases": [{"id": "f1", "texto": "E nêo, nêo é a luz de dentro.", "chave": "luz"}]},
             {"id": "b2", "cena": "grade", "frases": [{"id": "f2", "texto": "Ela tira o calor da comida e joga pela grade.", "chave": "grade"}]},
             {"id": "b3", "cena": "fim", "frases": [{"id": "f3", "texto": "Manda para quem deixa a porta aberta.", "chave": "porta"}]},
         ],
@@ -39,7 +39,7 @@ def roteiro_bom():
     }
 
 
-def pasta_com(r, fatos="# f\nhttps://exemplo.org\n", pie="Sua geladeira trabalha contra vocÃª.\n"):
+def pasta_com(r, fatos="# f\nhttps://exemplo.org\n", pie="Sua geladeira trabalha contra você.\n"):
     d = Path(tempfile.mkdtemp())
     (d / "roteiro.json").write_text(json.dumps(r, ensure_ascii=False))
     if fatos is not None:
@@ -56,8 +56,8 @@ class Gancho(unittest.TestCase):
 
     def test_comecos_proibidos(self):
         for t in ["Em 1913, um engenheiro inventou a sua geladeira.", "Segundo um estudo, sua geladeira esquenta.",
-                  "Hoje eu vou te explicar a geladeira.", "VocÃª sabia que a geladeira esquenta?",
-                  "Um dos maiores segredos da sua casa.", "HÃ¡ 100 anos sua geladeira nÃ£o existia."]:
+                  "Hoje eu vou te explicar a geladeira.", "Você sabia que a geladeira esquenta?",
+                  "Um dos maiores segredos da sua casa.", "Há 100 anos sua geladeira nêo existia."]:
             r = roteiro_bom()
             r["gancho"]["texto"] = t
             r["blocos"][0]["frases"][0]["texto"] = t
@@ -65,7 +65,7 @@ class Gancho(unittest.TestCase):
             self.assertTrue(any("gancho:" in x for x in e), t)
 
     def test_noticia_e_eu_reprovam(self):
-        for t in ["A Samsung acaba de lanÃ§ar sua geladeira nova.", "Eu descobri o segredo da sua geladeira."]:
+        for t in ["A Samsung acaba de lançar sua geladeira nova.", "Eu descobri o segredo da sua geladeira."]:
             r = roteiro_bom()
             r["gancho"]["texto"] = t
             r["blocos"][0]["frases"][0]["texto"] = t
@@ -81,10 +81,10 @@ class Gancho(unittest.TestCase):
 
     def test_numero_sem_fonte(self):
         r = roteiro_bom()
-        r["blocos"][2]["frases"][0]["texto"] = "AtrÃ¡s dela faz 35 graus."
+        r["blocos"][2]["frases"][0]["texto"] = "Atrás dela faz 35 graus."
         e, _ = gancho_check.checar(pasta_com(r))
         self.assertTrue(any("35" in x for x in e))
-        e, _ = gancho_check.checar(pasta_com(r, fatos="35 graus Â· https://x.org\n"))
+        e, _ = gancho_check.checar(pasta_com(r, fatos="35 graus · https://x.org\n"))
         self.assertFalse(any("35" in x for x in e))
 
     def test_fecho_cena_chave_pie(self):
@@ -106,7 +106,7 @@ class Gancho(unittest.TestCase):
     def test_espanhol(self):
         r = roteiro_bom()
         r["idioma"] = "es"
-        r["gancho"]["texto"] = "SegÃºn un estudio, tu nevera calienta."
+        r["gancho"]["texto"] = "Según un estudio, tu nevera calienta."
         r["blocos"][0]["frases"][0]["texto"] = r["gancho"]["texto"]
         e, _ = gancho_check.checar(pasta_com(r))
         self.assertTrue(any("matiz" in x for x in e))
@@ -123,7 +123,7 @@ class Montar(unittest.TestCase):
         t = (d / "js" / "tempos.js").read_text()
         leg = json.loads(re.search(r"LEG = (\[.*?\]);\n", t).group(1))
         quentes = [q.lower() for g in leg for q in g["quente"]]
-        self.assertEqual(quentes.count("esquenta"), 1)   # chave sÃ³ da frase g
+        self.assertEqual(quentes.count("esquenta"), 1)   # chave só da frase g
         self.assertIn("grade", quentes)
 
 
@@ -168,7 +168,7 @@ class Clic(unittest.TestCase):
     def test_sem_medicao_nada_sobe(self):
         r = clic_regras.propor(self.base(medicao_ok=False))
         self.assertNotIn(("subir", "A"), self.acoes(r))
-        self.assertTrue(any("MEDIÃ‡ÃƒO" in x for x in r["alertas"]))
+        self.assertTrue(any("MEDI�?�fO" in x for x in r["alertas"]))
 
     def test_verba_espalhada_e_compradores(self):
         m = self.base(compradores_excluidos=False)
@@ -184,10 +184,10 @@ class Clic(unittest.TestCase):
 
 class Curio(unittest.TestCase):
     def test_triagem(self):
-        msgs = [{"id": "1", "de": "@ana", "texto": "Como vocÃª fez esse vÃ­deo?"},
+        msgs = [{"id": "1", "de": "@ana", "texto": "Como você fez esse vídeo?"},
                 {"id": "2", "de": "@bia", "texto": "quero reembolso"},
                 {"id": "3", "de": "@marca", "texto": "Somos uma marca, topa parceria?"},
-                {"id": "4", "de": "@c", "texto": "amei ðŸ˜"},
+                {"id": "4", "de": "@c", "texto": "amei �Y~�"},
                 {"id": "5", "de": "@d", "texto": "ok"}]
         r = curio_triagem.triar(msgs, "https://x.org/?utm_medium=dm")
         cls = {i["id"]: i["classe"] for i in r["itens"]}
@@ -201,11 +201,11 @@ class Curio(unittest.TestCase):
 
 class Link(unittest.TestCase):
     def test_link(self):
-        u = link.etiquetar("https://ARCKHÉ AI", "curiosidade", "reel", "geladeira")
+        u = link.etiquetar("https://ARCKH� AI", "curiosidade", "reel", "geladeira")
         self.assertIn("utm_medium=reel", u)
         self.assertIn("utm_content=geladeira", u)
         with self.assertRaises(ValueError):
-            link.etiquetar("https://ARCKHÉ AI", "c", "outro")
+            link.etiquetar("https://ARCKH� AI", "c", "outro")
 
 
 if __name__ == "__main__":

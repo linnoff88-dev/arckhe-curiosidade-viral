@@ -1,6 +1,6 @@
 // Reel "Por que a sua geladeira esquenta a sua cozinha" — fotos reais da mesma geladeira + o invisível desenhado por cima.
-// Tudo é função do tempo t (evento hf-seek do HyperFrames): sem requestAnimationFrame, sem aleatório.
-// Não importa motor/base.js (ele pede ./terra.js, que não vem no motor do kit): os ajudantes estão copiados aqui.
+// Tudo é funçêo do tempo t (evento hf-seek do HyperFrames): sem requestAnimationFrame, sem aleatório.
+// Nêo importa motor/base.js (ele pede ./terra.js, que nêo vem no motor do kit): os ajudantes estêo copiados aqui.
 import { FIM, BLOCOS as B, FRASES as F, LEG, palavra } from './tempos.js';
 
 const clamp = (x, a = 0, b = 1) => Math.min(b, Math.max(a, x));
@@ -100,7 +100,7 @@ function camera(t) {
 }
 
 // ---------------------------------------------------------------- o invisível
-// Onda de calor: um trecho ondulado que sobe sem parar (posição = função de t), cor do calor, some nas pontas.
+// Onda de calor: um trecho ondulado que sobe sem parar (posiçêo = funçêo de t), cor do calor, some nas pontas.
 function ondaPath(x, y, len, amp, fase) {
   let d = `M${x + Math.sin(fase) * amp},${y}`;
   for (let s = 1; s <= 24; s++) { const yy = y - (len * s) / 24; d += ` L${(x + Math.sin(fase + s * 0.55) * amp).toFixed(1)},${yy.toFixed(1)}`; }
@@ -192,7 +192,7 @@ function fecho(t) {
   const cel = $('celular');
   cel.style.opacity = ramp(t, a + 0.5, a + 1.0);
   Object.assign(cel.style, { left: `${x - 14}px`, top: `${y - 14}px`, width: `${w + 28}px`, height: `${h + 28}px` });
-  // o botão Enviar aparece dentro da tela, embaixo; o dedo toca nele
+  // o botêo Enviar aparece dentro da tela, embaixo; o dedo toca nele
   const env = $('enviar');
   const bx = CEL.cx, by = CEL.cy + (1920 * CEL.s) / 2 - 150;
   const ap = out3(ramp(t, a + 1.0, a + 1.4));
@@ -258,7 +258,7 @@ function renderAt(t) {
   fecho(t);
 }
 
-// ---------------------------------------------------------------- ligação com o HyperFrames (espera fontes e fotos)
+// ---------------------------------------------------------------- ligaçêo com o HyperFrames (espera fontes e fotos)
 window.addEventListener('hf-seek', (e) => renderAt(e.detail.time));
 window.__hf = window.__hf || {}; window.__hf.buildReady = window.__hf.buildReady || {};
 const fontes = ['800 40px Sora', '700 40px Inter', '700 40px "JetBrains Mono"'].map((f) => document.fonts.load(f));

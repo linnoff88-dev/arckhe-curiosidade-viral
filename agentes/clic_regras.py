@@ -3,13 +3,13 @@
 
 Uso:  python3 agentes/clic_regras.py <metricas.json> [--json]
 
-As 4 regras (no código, não no prompt):
-  1. Sem OK não gasta: a saída é só proposta; quem liga, sobe ou pausa é o dono.
+As 4 regras (no código, nêo no prompt):
+  1. Sem OK nêo gasta: a saída é só proposta; quem liga, sobe ou pausa é o dono.
   2. Teto por dia: a soma do orçamento diário proposto nunca passa de `teto_dia`.
   3. Só sobe o que vende: aumenta só com retorno (receita ÷ gasto) ≥ `retorno_min` e pelo menos 1 venda.
   4. Corta rápido: anúncio que já gastou `gasto_corte` sem nenhuma venda → cortar e trocar por outro.
-E dois alarmes do caso real: medição quebrada (sem medir, nada sobe) e verba espalhada (muitos anúncios com
-pouca verba não aprendem: concentre).
+E dois alarmes do caso real: mediçêo quebrada (sem medir, nada sobe) e verba espalhada (muitos anúncios com
+pouca verba nêo aprendem: concentre).
 
 metricas.json:
 {
@@ -34,7 +34,7 @@ def propor(m: dict) -> dict:
     props, alertas = [], []
     medicao = m.get("medicao_ok", True)
     if not medicao:
-        alertas.append("MEDIÇÃO QUEBRADA: sem saber de onde vem a venda, nada sobe. Conserte a medição antes de "
+        alertas.append("MEDIÇêO QUEBRADA: sem saber de onde vem a venda, nada sobe. Conserte a mediçêo antes de "
                        "gastar mais (no caso real, um dia sem medir: 19 abriram o pagamento e 0 compraram).")
     if not m.get("compradores_excluidos", True):
         alertas.append("Quem já comprou ainda vê o anúncio: exclua os compradores do público.")
@@ -114,7 +114,7 @@ def texto(r: dict) -> str:
     ids = list(dict.fromkeys(p["anuncio"] for p in r["propostas"] if p["acao"] not in ("manter", "trocar")))
     ex = f"'ok {' '.join(ids[:2])}'" if ids else "'ok'"
     linhas += ["", f"Total proposto: {r['orcamento_total_proposto']:g}/dia (teto {r['teto_dia']:g}).",
-               f"Responda em uma linha: 'ok tudo', {ex} (só esses anúncios) ou 'não'."]
+               f"Responda em uma linha: 'ok tudo', {ex} (só esses anúncios) ou 'nêo'."]
     return "\n".join(linhas)
 
 

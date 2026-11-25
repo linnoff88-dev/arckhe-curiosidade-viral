@@ -1,24 +1,24 @@
-"""Voz LOCAL de um vÃ­deo com o tempo de cada palavra, para atar a imagem ao que Ã© dito. Sem API, sem custo.
+"""Voz LOCAL de um vêÂ­deo com o tempo de cada palavra, para atar a imagem ao que êÂ© dito. Sem API, sem custo.
 
 Uso:
   python3 voz.py --projeto DIR DIR/roteiro.json                 # gera o que falta (com cache por frase)
-  python3 voz.py --projeto DIR DIR/roteiro.json --simular       # sÃ³ mostra o que seria gerado
+  python3 voz.py --projeto DIR DIR/roteiro.json --simular       # sêÂ³ mostra o que seria gerado
   python3 voz.py --projeto DIR DIR/roteiro.json --frase hook --refazer
 
-roteiro.json (as chaves em espanhol do formato antigo tambÃ©m valem: bloques, hueco_bloques, diccionario):
+roteiro.json (as chaves em espanhol do formato antigo tambêÂ©m valem: bloques, hueco_bloques, diccionario):
   {"id": "lancamento", "pausa": 0.2, "intervalo_blocos": 0.6,
    "voz": "nei",                                   (opcional: nome em VC_VOZES ou caminho .wav)
-   "dicionario": [["ARCKHÉ", "ARCKHÉ"]],             (opcional: tela â†’ fala)
+   "dicionario": [["ARCKHê", "ARCKHê"]],             (opcional: tela ê¢â â fala)
    "blocos": [{"id": "abertura", "frases": [{"id": "hook", "texto": "..."}]}]}
 
 Como funciona:
-  1. Cada frase vira uma fala no Chatterbox (ARCKHÉvox, GPU) com a voz clonada (padrÃ£o: nei).
-  2. O Whisper large-v3 local ouve cada frase, mede a semelhanÃ§a com o texto e dÃ¡ o tempo de cada palavra.
-     Frase abaixo de VC_SIM_MIN (0,80) Ã© gerada de novo (atÃ© 2 vezes).
+  1. Cada frase vira uma fala no Chatterbox (ARCKHêvox, GPU) com a voz clonada (padrêÂ£o: nei).
+  2. O Whisper large-v3 local ouve cada frase, mede a semelhanêÂ§a com o texto e dêÂ¡ o tempo de cada palavra.
+     Frase abaixo de VC_SIM_MIN (0,80) êÂ© gerada de novo (atêÂ© 2 vezes).
   3. Junta tudo com `pausa` entre frases e `intervalo_blocos` entre blocos.
-SaÃ­da em DIR/voz/<id>/: voz.wav (mono, 48 kHz), tiempos.json e tiempos.js (window.TIEMPOS) com bloques, frases e
-palabras â€” o formato que assets/voz-sync/engine.mjs lÃª.
-VariÃ¡veis: VC_VOZ Â· VC_VOZES (pasta das vozes) Â· VC_IDIOMA (pt) Â· VC_SIM_MIN Â· CHATTERBOX_PYTHON Â· ARCKHÉVOX_DIR.
+SaêÂ­da em DIR/voz/<id>/: voz.wav (mono, 48 kHz), tiempos.json e tiempos.js (window.TIEMPOS) com bloques, frases e
+palabras ê¢â¬â o formato que assets/voz-sync/engine.mjs lêÂª.
+VariêÂ¡veis: VC_VOZ êÂ· VC_VOZES (pasta das vozes) êÂ· VC_IDIOMA (pt) êÂ· VC_SIM_MIN êÂ· CHATTERBOX_PYTHON êÂ· ARCKHêVOX_DIR.
 """
 import argparse
 import hashlib
@@ -32,7 +32,7 @@ import sys
 
 HOME = pathlib.Path.home()
 AQUI = pathlib.Path(__file__).resolve().parent
-VOX = pathlib.Path(os.environ.get("ARCKHÉVOX_DIR", HOME / "projetos/ARCKHÉvox"))
+VOX = pathlib.Path(os.environ.get("ARCKHêVOX_DIR", HOME / "projetos/ARCKHêvox"))
 CB_PY = os.environ.get("CHATTERBOX_PYTHON", str(HOME / "miniconda3/envs/chatterbox/bin/python3"))
 VOX_PY = str(VOX / "venv/bin/python")
 VOZES = pathlib.Path(os.environ.get("VC_VOZES", HOME / "projetos/timesmkt3/media/voice-refs"))
@@ -40,11 +40,11 @@ IDIOMA = os.environ.get("VC_IDIOMA", "pt")
 SIM_MIN = float(os.environ.get("VC_SIM_MIN", "0.80"))
 SR = 48000
 
-# O que aparece na tela â†’ o que a voz lÃª. O mais longo primeiro.
+# O que aparece na tela ê¢â â o que a voz lêÂª. O mais longo primeiro.
 DICIONARIO = [
-    (r"\bARCKHÉ\.CLUB\b", "ARCKHÉ Club"), (r"\bLLM\b", "Ã©le Ã©le Ãªme"), (r"\bIA\b", "i a"), (r"\bAPI\b", "a pÃª i"), (r"\bMP4\b", "Ãªme pÃª quatro"),
-    (r"\bHTML\b", "agÃ¡ tÃª Ãªme Ã©le"), (r"\bSVG\b", "Ã©sse vÃª gÃª"), (r"\bCRM\b", "cÃª Ã©rre Ãªme"),
-    (r"\bClaude Code\b", "ClÃ³d CÃ´ud"), (r"\bClaude\b", "ClÃ³d"), (r"\bGitHub\b", "guit rÃ£b"),
+    (r"\bARCKHê\.CLUB\b", "ARCKHê Club"), (r"\bLLM\b", "êÂ©le êÂ©le êÂªme"), (r"\bIA\b", "i a"), (r"\bAPI\b", "a pêÂª i"), (r"\bMP4\b", "êÂªme pêÂª quatro"),
+    (r"\bHTML\b", "agêÂ¡ têÂª êÂªme êÂ©le"), (r"\bSVG\b", "êÂ©sse vêÂª gêÂª"), (r"\bCRM\b", "cêÂª êÂ©rre êÂªme"),
+    (r"\bClaude Code\b", "ClêÂ³d CêÂ´ud"), (r"\bClaude\b", "ClêÂ³d"), (r"\bGitHub\b", "guit rêÂ£b"),
     (r"/([a-z][\w-]*)", lambda m: "barra " + m.group(1).replace("-", " ")),
 ]
 
@@ -63,7 +63,7 @@ def caminho_voz(nome):
 
 
 def sintetizar(itens, pasta, ref):
-    """itens = [(chave, texto)] â†’ {chave: wav}. Um carregamento do modelo por chamada."""
+    """itens = [(chave, texto)] ê¢â â {chave: wav}. Um carregamento do modelo por chamada."""
     pasta.mkdir(parents=True, exist_ok=True)
     sj, oj = pasta / "segs.json", pasta / "out.json"
     sj.write_text(json.dumps([{"text_trad": t, "start": 0.0, "end": 1.0} for _, t in itens], ensure_ascii=False))
@@ -78,7 +78,7 @@ def sintetizar(itens, pasta, ref):
 
 
 def alinhar(wavs, textos, pasta):
-    """wavs/textos = {chave: â€¦} â†’ {chave: {wav, dur, sim, heard, words}}"""
+    """wavs/textos = {chave: ê¢â¬Â¦} ê¢â â {chave: {wav, dur, sim, heard, words}}"""
     chaves = sorted(wavs)
     rq, rs = pasta / "al_in.json", pasta / "al_out.json"
     rq.write_text(json.dumps({"lang": IDIOMA, "segs": [{"wav": wavs[k], "text": textos[k]} for k in chaves]}, ensure_ascii=False))
@@ -89,7 +89,7 @@ def alinhar(wavs, textos, pasta):
 
 
 def repartir(texto, ouvidas):
-    """Palavras da TELA com os tempos das palavras FALADAS (quando o dicionÃ¡rio muda a contagem, reparte por tamanho)."""
+    """Palavras da TELA com os tempos das palavras FALADAS (quando o dicionêÂ¡rio muda a contagem, reparte por tamanho)."""
     vistas = texto.split()
     if len(vistas) == len(ouvidas):
         return [{"texto": v, "inicio": o[1], "fin": o[2]} for v, o in zip(vistas, ouvidas)]
@@ -107,7 +107,7 @@ def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("roteiro")
     ap.add_argument("--projeto", "--proyecto", dest="projeto", default=".")
-    ap.add_argument("--frase", help="com --refazer: gera de novo sÃ³ esta frase")
+    ap.add_argument("--frase", help="com --refazer: gera de novo sêÂ³ esta frase")
     ap.add_argument("--refazer", "--rehacer", dest="refazer", action="store_true")
     ap.add_argument("--simular", action="store_true")
     a = ap.parse_args()
@@ -122,7 +122,7 @@ def main():
     ref = caminho_voz(voz)
     for need in (CB_PY, VOX_PY, ref):
         if not os.path.exists(need):
-            sys.exit(f"Falta: {need}" + (" â€” defina VC_VOZ=/caminho/sua-voz.wav" if str(need) == str(ref) else " (ver README â€º InstalaÃ§Ã£o)"))
+            sys.exit(f"Falta: {need}" + (" ê¢â¬â defina VC_VOZ=/caminho/sua-voz.wav" if str(need) == str(ref) else " (ver README ê¢â¬Âº InstalaêÂ§êÂ£o)"))
 
     saida = projeto / "voz" / rot["id"]
     cache = saida / "cache"
@@ -130,7 +130,7 @@ def main():
     frases = [(b["id"], f) for b in blocos for f in b["frases"]]
     ids = [f["id"] for _, f in frases]
     if len(set(ids)) != len(ids):
-        sys.exit("HÃ¡ id de frase repetido no roteiro: cada frase precisa de um id Ãºnico.")
+        sys.exit("HêÂ¡ id de frase repetido no roteiro: cada frase precisa de um id êÂºnico.")
 
     def chave(f):
         return hashlib.sha1(json.dumps([str(ref), IDIOMA, falado(f["texto"], extra)]).encode()).hexdigest()[:12]
@@ -139,10 +139,10 @@ def main():
         return cache / f"{f['id']}-{chave(f)}.json"
 
     falta = [f for _, f in frases if not arq(f).exists() or (a.refazer and a.frase in (None, f["id"]))]
-    print(f"{rot['id']}: {len(frases)} frases Â· {len(falta)} por gerar Â· voz {voz}")
+    print(f"{rot['id']}: {len(frases)} frases êÂ· {len(falta)} por gerar êÂ· voz {voz}")
     if a.simular:
         for f in falta:
-            print(f"  Â· {f['id']}: Â«{falado(f['texto'], extra)[:90]}Â»")
+            print(f"  êÂ· {f['id']}: êÂ«{falado(f['texto'], extra)[:90]}êÂ»")
         return
 
     if falta:
@@ -167,7 +167,7 @@ def main():
         shutil.rmtree(tmp, ignore_errors=True)
         ruins = [(k, melhor[k]["sim"], melhor[k]["heard"]) for k in todo]
         for k, s, h in ruins:
-            print(f"  âš  {k}: semelhanÃ§a {s} â€” ouvido Â«{h}Â» (reescreva a frase ou rode com --refazer --frase {k})")
+            print(f"  ê¢Å¡Â  {k}: semelhanêÂ§a {s} ê¢â¬â ouvido êÂ«{h}êÂ» (reescreva a frase ou rode com --refazer --frase {k})")
 
     # monta a pista e os tempos
     lista, t, ib, ifr, ip = [], 0.0, [], [], []
@@ -189,8 +189,8 @@ def main():
             if j:
                 lista.append(silencio(pausa)); t += pausa
             d = json.loads(arq(f).read_text())
-            # corta a frase entre a 1Âª e a Ãºltima palavra ouvida: o Chatterbox Ã s vezes deixa respiraÃ§Ã£o ou
-            # ruÃ­do de 1â€“3 s no fim, que viraria buraco entre as frases
+            # corta a frase entre a 1êÂª e a êÂºltima palavra ouvida: o Chatterbox êÂ s vezes deixa respiraêÂ§êÂ£o ou
+            # ruêÂ­do de 1ê¢â¬â3 s no fim, que viraria buraco entre as frases
             a0 = max(0.0, d["words"][0][1] - 0.06)
             a1 = min(d["dur"], d["words"][-1][2] + 0.18)
             corte = trab / f"{f['id']}.wav"
@@ -216,7 +216,7 @@ def main():
     (saida / "tiempos.json").write_text(json.dumps(dados, ensure_ascii=False, indent=1))
     (saida / "tiempos.js").write_text("window.TIEMPOS=" + json.dumps(dados, ensure_ascii=False) + ";\n")
     shutil.rmtree(trab, ignore_errors=True)
-    print(f"{rot['id']}: {dados['duracion']} s Â· {len(ifr)} frases Â· {len(ip)} palavras â†’ {saida}")
+    print(f"{rot['id']}: {dados['duracion']} s êÂ· {len(ifr)} frases êÂ· {len(ip)} palavras ê¢â â {saida}")
 
 
 if __name__ == "__main__":

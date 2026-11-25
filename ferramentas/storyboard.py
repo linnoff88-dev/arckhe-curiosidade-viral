@@ -3,9 +3,9 @@
 
 Uso:  python3 ferramentas/storyboard.py <pasta-do-reel> [--abrir]
 
-Cada ficha mostra um esboço da composição (do campo boceto), as frases com a chave destacada, quanto tempo
+Cada ficha mostra um esboço da composiçêo (do campo boceto), as frases com a chave destacada, quanto tempo
 dura (2,7 palavras/s), como entra e o que soa. No topo: o gancho escolhido e os 3 de reserva.
-É o único ponto de parada do processo: o diretor aprova, muda ou pede outra versão aqui.
+É o único ponto de parada do processo: o diretor aprova, muda ou pede outra versêo aqui.
 """
 import html
 import json
@@ -104,7 +104,7 @@ def gerar(pasta: Path):
 <span class="tag">entra: {esc(info.get('entrada','corte'))}</span>{som}</div></div>""")
     alvo = r.get("duracao")
     if alvo and abs(total - alvo) > alvo * 0.25:
-        avisos.append(f"duração estimada {total:.0f} s × pedida {alvo} s")
+        avisos.append(f"duraçêo estimada {total:.0f} s × pedida {alvo} s")
     g = r.get("gancho") or {}
     res = "".join(f'<p class="res">reserva ({esc(x.get("forma"))}): <em>{esc(x.get("texto"))}</em> — {esc(x.get("imagem"))}</p>'
                   for x in r.get("reserva", []))
