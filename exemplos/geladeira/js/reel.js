@@ -200,7 +200,7 @@ function fecho(t) {
   env.style.opacity = ap;
   env.style.left = `${bx - 120}px`; env.style.top = `${by - 44}px`;
   env.style.transform = `scale(${(0.9 + 0.1 * ap) * (1 - 0.08 * aperto)})`;
-  env.style.background = aperto > 0.3 || t > T.toque + 0.35 ? '#ffe36b' : '#FACC15';
+  env.style.background = aperto > 0.3 || t > T.toque + 0.35 ? '#ffe36b' : '#6C67BD';
   const dedo = $('dedo');
   const chega = io(ramp(t, T.toque - 0.7, T.toque));
   dedo.style.opacity = Math.min(ramp(t, T.toque - 0.8, T.toque - 0.5), 1 - ramp(t, FIM - 0.6, FIM - 0.2));

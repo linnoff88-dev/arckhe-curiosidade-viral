@@ -1,6 +1,7 @@
 <!doctype html>
 <html lang="pt-BR" data-resolution="portrait">
 <head>
+<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=1080, height=1920" />
 <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
@@ -10,7 +11,7 @@
   /* atrás de tudo no fecho: a mesma geladeira, desfocada */
   #fundo { position: absolute; inset: -40px; background: url(media/frente.png) center/cover; filter: blur(26px) brightness(.38); opacity: 0; z-index: 0; }
   /* o celular: moldura desenhada; o palco (a cena) encolhe para dentro dela no fecho */
-  #tela { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; transform-origin: 0 0; overflow: hidden; z-index: 1; background: #0c0c10; }
+  #tela { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; transform-origin: 0 0; overflow: hidden; z-index: 1; background: #0a0a14; }
   #palco { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; transform-origin: 0 0; }
   .foto { position: absolute; inset: 0; width: 1080px; height: 1920px; object-fit: cover; opacity: 0; }
   .brilho { position: absolute; z-index: 1000; opacity: 0; mix-blend-mode: screen; pointer-events: none; }
@@ -22,7 +23,7 @@
   #gancho { position: absolute; left: 60px; right: 160px; top: 210px; z-index: 6; opacity: 0;
     font: 800 92px/1.02 Sora, sans-serif; color: #fff; letter-spacing: -.015em;
     text-shadow: 0 2px 4px rgba(0,0,0,.6), 0 8px 30px rgba(0,0,0,.6); }
-  #gancho em { font-style: normal; color: #FACC15; }
+  #gancho em { font-style: normal; color: #6C67BD; }
   /* legenda em cima (o método pede em cima; o reel.css a deixa embaixo) */
   #leg { top: 250px; left: 470px; width: 840px; font-size: 64px; }
   /* conta do calor (cifra) */
@@ -39,10 +40,38 @@
   /* moldura do celular */
   #celular { position: absolute; z-index: 4; opacity: 0; border-radius: 64px; border: 14px solid #1d1f26;
     box-shadow: 0 0 0 3px #3a3d47, 0 30px 80px rgba(0,0,0,.7); pointer-events: none; }
-  #enviar { position: absolute; z-index: 5; opacity: 0; font: 800 44px Inter, sans-serif; color: #0c0c10; background: #FACC15;
+  #enviar { position: absolute; z-index: 5; opacity: 0; font: 800 44px Inter, sans-serif; color: #0a0a14; background: #6C67BD;
     padding: 18px 52px; border-radius: 999px; box-shadow: 0 8px 26px rgba(0,0,0,.5); }
   #dedo { position: absolute; z-index: 6; opacity: 0; width: 120px; height: 120px; border-radius: 50%;
     background: rgba(255,255,255,.35); border: 5px solid rgba(255,255,255,.9); }
+
+/* === ARCKHÉ Responsive === */
+@media (max-width: 768px) {
+    body { font-size: 15px; }
+    .wrap, .container, .maxw { padding: 0 1rem; }
+    h1 { font-size: 1.8rem; }
+    h2 { font-size: 1.4rem; }
+    h3 { font-size: 1.2rem; }
+    .grid, .cols { grid-template-columns: 1fr; }
+    .nav, .menu { flex-wrap: wrap; }
+    .btn, .cta { width: 100%; text-align: center; }
+    .hero, .banner { padding: 2rem 1rem; }
+    table { display: block; overflow-x: auto; }
+    pre { font-size: 0.8rem; overflow-x: auto; }
+    img, video { max-width: 100%; height: auto; }
+}
+@media (max-width: 480px) {
+    body { font-size: 14px; }
+    h1 { font-size: 1.5rem; }
+    h2 { font-size: 1.2rem; }
+    .grid, .cols { grid-template-columns: 1fr; }
+    .btn, .cta { padding: 0.7rem 1rem; }
+}
+@media (min-width: 1200px) {
+    .wrap, .container { max-width: 1100px; margin: 0 auto; }
+}
+/* Viewport meta (se não existir) */
+
 </style>
 </head>
 <body>

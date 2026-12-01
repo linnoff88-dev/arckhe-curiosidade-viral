@@ -1,6 +1,6 @@
 # curiosidade-viral
 
-[![Curiosidad viral](guia/assets/banner-es.jpg)](https://linnoff88-dev.github.io/
+[![Curiosidad viral](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-curiosidade-viral/
 
 **ê°Å¸â¡Â§ê°Å¸â¡Â· [PortuguêÂªs](README.md) êÂ· ê°Å¸â¡Âºê°Å¸â¡Â¸ [English](README.en.md) êÂ· ê°Å¸â¡Âªê°Å¸â¡Â¸ [EspaêÂ±ol](README.es.md)**
 
@@ -8,7 +8,7 @@
 
 curiosidade-viral es un kit (una "skill" para Claude Code o Codex) que crea reels verticales de curiosidades sin que nadie aparezca: una voz explica y la pantalla muestra de cerca un objeto cotidiano. Sirve para quien quiere crear una cuenta de contenido corto sin grabar ni editar. El kit verifica el gancho antes de gastar, pide tu aprobaciêÂ³n para un storyboard, graba la voz en tu computadora y monta el video con cêÂ³digo. TambiêÂ©n incluye dos agentes que leen mensajes y cifras de anuncios y solo proponen. Necesitas Node.js, ffmpeg, Python y Claude Code o Codex.
 
-ê°Å¸ââ GuêÂ­a completa: **https://linnoff88-dev.github.io/
+ê°Å¸ââ GuêÂ­a completa: **https://linnoff88-dev.github.io/arckhe-curiosidade-viral/
 
 ê°Å¸Å½Â¬ Video: **https://www.youtube.com/watch?v=TvcCIu0Rysk** êÂ· Short: https://youtube.com/shorts/bozJZre8N6U
 
@@ -28,7 +28,7 @@ Y como viralizar es la parte fêÂ¡cil, el kit incluye el resto del modelo: *
 | `ferramentas/` | `novo.py`, `gancho_check.py` (verificador), `storyboard.py`, `voz.py` (voz local sincronizada con la palabra), `montar.py`, `mezcla.py`, `preparar.py` |
 | `motor/` | base del renderizado (HyperFrames + Three.js), fuentes locales |
 | `agentes/` | `curio.md` + `curio_triagem.py`, `clic.md` + `clic_regras.py`, `link.py`, ejemplos |
-| `exemplos/geladeira/` | el reel de demostraciêÂ³n, del guion a la pêÂ¡gina del reel (MP4 en [Releases](https://github.com/linnoff88-dev/curiosidade-viral/releases/tag/video-v1.0.0)) |
+| `exemplos/geladeira/` | el reel de demostraciêÂ³n, del guion a la pêÂ¡gina del reel (MP4 en [Releases](https://github.com/linnoff88-dev/arckhe-curiosidade-viral/releases/tag/video-v1.0.0)) |
 | `docs/caso-e-metodo.md` | el caso real (una semana, cuenta desde cero) y lo que enseêÂ±a |
 | `testes/` | `python3 -m unittest discover -s testes` |
 
@@ -59,7 +59,7 @@ Y como viralizar es la parte fêÂ¡cil, el kit incluye el resto del modelo: *
 ## Instalar
 
 ```bash
-git clone https://github.com/linnoff88-dev/curiosidade-viral.git
+git clone https://github.com/linnoff88-dev/arckhe-curiosidade-viral.git
 cd curiosidade-viral
 bash instalar.sh
 ```

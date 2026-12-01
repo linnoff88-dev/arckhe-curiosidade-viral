@@ -1,6 +1,6 @@
 # curiosidade-viral
 
-[![Viral curiosity](guia/assets/banner-en.jpg)](https://linnoff88-dev.github.io/
+[![Viral curiosity](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-curiosidade-viral/
 
 **ðŸ‡§ðŸ‡· [Português](README.md) Â· ðŸ‡ºðŸ‡¸ [English](README.en.md) Â· ðŸ‡ªðŸ‡¸ [Espaê±ol](README.es.md)**
 
@@ -8,7 +8,7 @@
 
 curiosidade-viral is a kit (a "skill" for Claude Code or Codex) that makes vertical curiosity reels without anyone appearing on camera: a voice explains while the screen shows an everyday object up close. Itâ€™s for anyone who wants to create a short-form content account without filming or editing. The kit checks the hook before you spend, asks for your approval on a storyboard, records the voice on your computer, and assembles the video with code. It also includes two agents that read messages and ad metrics and only make recommendations. You need Node.js, ffmpeg, Python, and Claude Code or Codex.
 
-ðŸ“– Full guide: **https://linnoff88-dev.github.io/
+ðŸ“– Full guide: **https://linnoff88-dev.github.io/arckhe-curiosidade-viral/
 
 ðŸŽ¬ Video: **https://www.youtube.com/watch?v=TvcCIu0Rysk** Â· Short: https://youtube.com/shorts/bozJZre8N6U
 
@@ -28,7 +28,7 @@ And since going viral is the easy part, the kit includes the rest of the model: 
 | `ferramentas/` | `novo.py`, `gancho_check.py` (checker), `storyboard.py`, `voz.py` (local voice aligned to the word), `montar.py`, `mezcla.py`, `preparar.py` |
 | `motor/` | render base (HyperFrames + Three.js), local fonts |
 | `agentes/` | `curio.md` + `curio_triagem.py`, `clic.md` + `clic_regras.py`, `link.py`, examples |
-| `exemplos/geladeira/` | the demo reel, from script to the reel page (MP4 in [Releases](https://github.com/linnoff88-dev/curiosidade-viral/releases/tag/video-v1.0.0)) |
+| `exemplos/geladeira/` | the demo reel, from script to the reel page (MP4 in [Releases](https://github.com/linnoff88-dev/arckhe-curiosidade-viral/releases/tag/video-v1.0.0)) |
 | `docs/caso-e-metodo.md` | the real case (one week, an account from scratch) and what it teaches |
 | `testes/` | `python3 -m unittest discover -s testes` |
 
@@ -59,7 +59,7 @@ And since going viral is the easy part, the kit includes the rest of the model: 
 ## Install
 
 ```bash
-git clone https://github.com/linnoff88-dev/curiosidade-viral.git
+git clone https://github.com/linnoff88-dev/arckhe-curiosidade-viral.git
 cd curiosidade-viral
 bash instalar.sh
 ```
