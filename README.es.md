@@ -66,7 +66,7 @@ bash instalar.sh
 
 Necesita Node.js 22+, ffmpeg y Python 3 con numpy (Ubuntu/Debian: `sudo apt install python3-numpy`; Mac: `python3 -m pip install numpy`).
 
-**Voz local (opcional, requiere GPU NVIDIA):** `voz.py` usa Chatterbox (clona tu voz a partir de 10ê¢â¬â20 s de audio) y Whisper (mide el tiempo de cada palabra). Indica dêÂ³nde estêÂ¡n: `CHATTERBOX_PYTHON` (python del entorno de Chatterbox), `ARCKHêVOX_DIR`
+**Voz local (opcional, requiere GPU NVIDIA):** `voz.py` usa Chatterbox (clona tu voz a partir de 10ê¢â¬â20 s de audio) y Whisper (mide el tiempo de cada palabra). Indica dêÂ³nde estêÂ¡n: `CHATTERBOX_PYTHON` (python del entorno de Chatterbox), `ARCKHÉVOX_DIR`
 (carpeta con el venv de Whisper) y `VC_VOZ=/caminho/tu-voz.wav`. Sin GPU, omite la voz: `montar.py --sem-voz` crea el reel con subtêÂ­tulos y mêÂºsica.
 
 Nada de esto llama a una API de pago.
@@ -82,4 +82,4 @@ Nada de esto llama a una API de pago.
 
 Las cifras del caso corresponden a una semana y no son una promesa de resultados.
 
-Licencia MIT êÂ· ARCKHê êÂ· https://ARCKHê AI
+Licencia MIT êÂ· ARCKHÉ êÂ· https://ARCKHÉ AI

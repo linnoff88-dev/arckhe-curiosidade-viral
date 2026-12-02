@@ -29,8 +29,8 @@ Curiosidade: ~30 s. Produto ou serviêÂ§o: 20ê¢â¬â35 s. NêÂ£
 
 ## Fecho
 
-O fecho êÂ© sempre o mesmo da conta (fica em `preferencias.md`). No ARCKHê:
-"Manda para quem sempre te pergunta isso." ou "Tem mais no ARCKHê AI."
+O fecho êÂ© sempre o mesmo da conta (fica em `preferencias.md`). No ARCKHÉ:
+"Manda para quem sempre te pergunta isso." ou "Tem mais no ARCKHÉ AI."
 
 ## roteiro.json
 

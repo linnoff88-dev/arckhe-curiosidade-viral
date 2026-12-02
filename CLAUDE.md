@@ -1,6 +1,6 @@
 # CLAUDE.md ê¢â¬â curiosidade-viral
 
-Kit/skill do ARCKHê: reel 9:16 de curiosidade sem rosto (mêÂ©todo em `metodo/`, passo a passo em `SKILL.md`) + agentes
+Kit/skill do ARCKHÉ: reel 9:16 de curiosidade sem rosto (mêÂ©todo em `metodo/`, passo a passo em `SKILL.md`) + agentes
 Curio/Clic que sêÂ³ propêÂµem (`agentes/`). Repo linnoff88-dev/curiosidade-viral, autor dos commits `linnoff88-dev <linnoff88-dev@gmail.com>`.
 Guia em `guia/` (PT, `guia/en/`, `guia/es/`), GitHub Pages da raiz.
 

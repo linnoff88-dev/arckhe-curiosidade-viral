@@ -1,6 +1,6 @@
 # Curiosidade viral ê¢â¬â o caso e o mêÂ©todo (07/11/2026)
 
-Base: um experimento real de um criador (uma semana, outubro de 2026), analisado pelo ARCKHê.
+Base: um experimento real de um criador (uma semana, outubro de 2026), analisado pelo ARCKHÉ.
 Os nêÂºmeros sêÂ£o dele, de uma semana, e nêÂ£o sêÂ£o promessa de renda.
 
 ## O que o caso mostra
@@ -64,15 +64,15 @@ Os nêÂºmeros sêÂ£o dele, de uma semana, e nêÂ£o sêÂ£o promes
 - Planilha de mediêÂ§êÂ£o diêÂ¡ria: views, seguidores, salvamentos, envios; comparar post manual êâ agendado.
 
 **Fase 3 ê¢â¬â os dois agentes (kit `conta-viral-agentes`)**
-- **Curio:** responde "como faz?" levando ao guia/ARCKHê AI, resumo 4êâ/dia no v3, repassa queixas.
+- **Curio:** responde "como faz?" levando ao guia/ARCKHÉ AI, resumo 4êâ/dia no v3, repassa queixas.
 - **Clic:** sêÂ³ lêÂª mêÂ©tricas e **propêÂµe** (cortar, subir, trocar), com as 4 regras escritas no cêÂ³digo
   (sem OK nêÂ£o gasta, teto diêÂ¡rio, sêÂ³ sobe com ROAS ê¢â°Â¥ 1,5, corta rêÂ¡pido). Sem API de anêÂºncios atêÂ© o Nei autorizar.
-- Funil ARCKHê: o conteêÂºdo êÂ© grêÂ¡tis ê¢â â o "produto" êÂ© a entrada no ARCKHê AI / Telegram (link etiquetado por reel,
+- Funil ARCKHÉ: o conteêÂºdo êÂ© grêÂ¡tis ê¢â â o "produto" êÂ© a entrada no ARCKHÉ AI / Telegram (link etiquetado por reel,
   para saber qual vêÂ­deo trouxe a pessoa).
 
 **Fase 4 ê¢â¬â conteêÂºdo sobre o caso**
 - Explicavideo "Uma conta do zero a 4 milhêÂµes de views com IA ê¢â¬â e o que dêÂ¡ dinheiro" (sem citar a fonte) + r7ex.
-- Portal + têÂ³pico ARCKHê.VIDEOS.
+- Portal + têÂ³pico ARCKHÉ.VIDEOS.
 
 ## Travas
 - Voz local, nêÂ£o ElevenLabs. Meta Ads / API do Instagram para responder DM = API nêÂ£o autorizada ê¢â â sêÂ³ com OK explêÂ­cito.
