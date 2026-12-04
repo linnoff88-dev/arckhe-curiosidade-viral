@@ -1,8 +1,8 @@
-"""Ajudante do voz.py ê¢â¬â roda no Python do ARCKHêvox (faster-whisper + soundfile).
+"""Ajudante do voz.py — roda no Python do ARCKHêvox (faster-whisper + soundfile).
 Uso: python _align.py <pedido.json> <saida.json>
 pedido = {"lang": "pt", "segs": [{"wav": ..., "text": ...}, ...]}
-Para cada frase: corta o silêÂªncio da ponta, transcreve com tempo por palavra e mede a semelhanêÂ§a com o texto.
-SaêÂ­da = {"segs": [{"wav": <cortado>, "dur": s, "words": [[w, a, b]], "heard": "...", "sim": 0..1}]}"""
+Para cada frase: corta o silêncio da ponta, transcreve com tempo por palavra e mede a semelhança com o texto.
+Saída = {"segs": [{"wav": <cortado>, "dur": s, "words": [[w, a, b]], "heard": "...", "sim": 0..1}]}"""
 import sys, json, re, difflib, unicodedata, fcntl
 import numpy as np, soundfile as sf
 
@@ -28,7 +28,7 @@ def trim(path):
     return out, len(a) / sr
 
 
-# Um Whisper por vez na mêÂ¡quina (mesmo lock do explicavideos: GPU dividida).
+# Um Whisper por vez na máquina (mesmo lock do explicavideos: GPU dividida).
 with open("/tmp/explicavideos-whisper.lock", "w") as lock:
     fcntl.flock(lock, fcntl.LOCK_EX)
     from faster_whisper import WhisperModel

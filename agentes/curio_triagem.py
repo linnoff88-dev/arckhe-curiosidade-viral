@@ -1,16 +1,16 @@
 #!/usr/bin/env python3
-"""Curio ê¢â¬â o agente da conta. Separa as mensagens e comentêÂ¡rios e PROPêâ¢E respostas. NêÂ£o envia nada.
+"""Curio — o agente da conta. Separa as mensagens e comentários e PROPÕE respostas. Não envia nada.
 
 Uso:  python3 agentes/curio_triagem.py <mensagens.json> --link <url> [--estado estado.json] [--json]
 
-mensagens.json: [{"id": "m1", "de": "@ana", "onde": "dm|comentario", "texto": "como vocêÂª fez esse vêÂ­deo?"}]
+mensagens.json: [{"id": "m1", "de": "@ana", "onde": "dm|comentario", "texto": "como você fez esse vídeo?"}]
 
 O que faz:
-  - "como faz?" / "qual app?" / "me ensina"  ê¢â â resposta pronta com o link etiquetado (vocêÂª revisa e envia);
-  - queixa, reembolso, marca/parceria        ê¢â â vai para vocêÂª, sem resposta automêÂ¡tica;
-  - elogio                                    ê¢â â curtir (sugestêÂ£o);
-  - o resto                                   ê¢â â ignora.
-Com --estado, lembra quais ids jêÂ¡ viu e sêÂ³ avisa quando hêÂ¡ NOVIDADE (pensado para rodar 4êâ/dia).
+  - "como faz?" / "qual app?" / "me ensina"  → resposta pronta com o link etiquetado (você revisa e envia);
+  - queixa, reembolso, marca/parceria        → vai para você, sem resposta automática;
+  - elogio                                    → curtir (sugestão);
+  - o resto                                   → ignora.
+Com --estado, lembra quais ids já viu e só avisa quando há NOVIDADE (pensado para rodar 4×/dia).
 """
 import json
 import re
@@ -20,11 +20,11 @@ from pathlib import Path
 
 CLASSES = [
     ("reembolso", r"reembols|estorn|devolu|devolv|cancelar (a )?compra|meu dinheiro|refund|chargeback"),
-    ("queixa", r"nao funciona|nêÂ£o funciona|golpe|fraude|enganad|pessim|pêÂ©ssim|horrivel|horrêÂ­vel|reclam|denunci|scam"),
-    ("marca", r"parceria|publi\b|publipost|collab|patrocin|orcamento|orêÂ§amento|media ?kit|sou da marca|agencia|agêÂªncia"),
-    ("como_faz", r"como (voce|vocêÂª|vc|tu)? ?(fez|faz|faco|faêÂ§o|cria|criou)|qual (app|programa|ia|ferramenta|site)|"
+    ("queixa", r"nao funciona|não funciona|golpe|fraude|enganad|pessim|péssim|horrivel|horrível|reclam|denunci|scam"),
+    ("marca", r"parceria|publi\b|publipost|collab|patrocin|orcamento|orçamento|media ?kit|sou da marca|agencia|agência"),
+    ("como_faz", r"como (voce|você|vc|tu)? ?(fez|faz|faco|faço|cria|criou)|qual (app|programa|ia|ferramenta|site)|"
                  r"me ensina|tutorial|passo a passo|link|onde (aprendo|compro|acho)|quero fazer|como se faz|ensina"),
-    ("elogio", r"incr[iêÂ­]vel|amei|top\b|sensacional|muito bom|que legal|perfeito|show\b|parab[eêÂ©]ns|ê°Å¸ËÂ|ê°Å¸âÂ¥|ê°Å¸âÂ"),
+    ("elogio", r"incr[ií]vel|amei|top\b|sensacional|muito bom|que legal|perfeito|show\b|parab[eé]ns|ê°Å¸ËÂ|🔥|ê°Å¸âÂ"),
 ]
 PARA_DONO = {"reembolso", "queixa", "marca"}
 
@@ -44,10 +44,10 @@ def classificar(texto: str) -> str:
 
 def resposta(classe: str, link: str, nome: str = "") -> str:
     if classe == "como_faz":
-        return (f"Oi{(' ' + nome) if nome else ''}! Eu explico o passo a passo inteiro, de graêÂ§a, aqui: {link} "
-                "Qualquer dêÂºvida, me chama.")
+        return (f"Oi{(' ' + nome) if nome else ''}! Eu explico o passo a passo inteiro, de graça, aqui: {link} "
+                "Qualquer dúvida, me chama.")
     if classe == "elogio":
-        return "(curtir o comentêÂ¡rio)"
+        return "(curtir o comentário)"
     return ""
 
 
@@ -73,10 +73,10 @@ def triar(msgs, link, vistos=None):
 def texto(r):
     if not r["novidade"]:
         return "Curio: nada novo."
-    out = ["Curio êÂ· novidades da conta (nada foi enviado)", ""]
+    out = ["Curio · novidades da conta (nada foi enviado)", ""]
     dono = [i for i in r["itens"] if i["para_dono"]]
     if dono:
-        out.append("Para vocêÂª decidir:")
+        out.append("Para você decidir:")
         for i in dono:
             out.append(f"  [{i['classe']}] {i['de']} ({i['onde']}): {i['texto']}")
         out.append("")

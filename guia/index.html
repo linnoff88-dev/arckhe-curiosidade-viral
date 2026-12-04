@@ -2,23 +2,22 @@
 
 <html lang="pt-BR">
 <head>
-<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1" name="viewport"/>
-<title>curiosidade-viral ê¢â¬â reels de curiosidade sem rosto feitos por IA</title>
-<meta content="Kit grêÂ¡tis do ARCKHÉ: reels de curiosidade sem rosto feitos por IA, com gancho conferido, storyboard antes de gastar, voz local e dois agentes que sêÂ³ propêÂµem." name="description"/>
+<title>curiosidade-viral — reels de curiosidade sem rosto feitos por IA</title>
+<meta content="Kit grátis do ARCKHÉ AI: reels de curiosidade sem rosto feitos por IA, com gancho conferido, storyboard antes de gastar, voz local e dois agentes que só propõem." name="description"/>
 <link href="https://fonts.googleapis.com" rel="preconnect"/>
 <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&amp;family=Inter:wght@400;500;600&amp;family=JetBrains+Mono:wght@400;600&amp;display=swap" rel="stylesheet"/>
 <style>
   :root{
-    --bg:#0a0a14; --bg2:#14141f; --card:#1a1a2e; --line:#26263a;
-    --txt:#e8e6e0; --mut:#9a97a8; --amb:#6C67BD; --amb2:#aa85b1; --sky:#697B93; --pro:#cbd5e1;
+    --bg:#0c0c10; --bg2:#14141b; --card:#16161e; --line:#272730;
+    --txt:#e9e9ee; --mut:#9a9aa6; --amb:#E2A23B; --amb2:#f0c070; --sky:#38bdf8; --pro:#cbd5e1;
     color-scheme:dark;
   }
   body.light{
-    --bg:#0a0a14; --bg2:#14141f; --card:#ffffff; --line:#e1e3ea;
-    --txt:#1a1a22; --mut:#5b5b68; --amb:#6C67BD; --amb2:#6C67BD; --sky:#697B93; --pro:#b45309;
+    --bg:#f6f7f9; --bg2:#eceef2; --card:#ffffff; --line:#e1e3ea;
+    --txt:#1a1a22; --mut:#5b5b68; --amb:#b9791d; --amb2:#a16207; --sky:#0369a1; --pro:#b45309;
     color-scheme:light;
   }
   body.light .hero .glow{opacity:.5}
@@ -38,8 +37,8 @@
   nav .brand{display:flex;align-items:center;gap:8px;font-family:Sora;font-weight:800;letter-spacing:-.02em;color:var(--amb)}
   nav .brand .emoji{font-size:1.25rem}
   nav .sep{color:var(--mut);opacity:.45}
-  nav .ARCKHÉ{color:var(--sky);font-weight:600;font-size:.88rem;font-family:Sora}
-  nav .ARCKHÉ:hover{filter:brightness(1.15)}
+  nav .inema{color:var(--sky);font-weight:600;font-size:.88rem;font-family:Sora}
+  nav .inema:hover{filter:brightness(1.15)}
   nav .pro{color:var(--pro);font-weight:600;font-size:.88rem;font-family:Sora}
   nav .pro:hover{filter:brightness(1.15)}
   nav .clubpro{display:inline-flex;align-items:center;gap:6px}
@@ -49,7 +48,7 @@
   .lang a{color:var(--mut);padding:.2em .45em;border-radius:6px} .lang a.on{color:var(--amb);background:rgba(226,162,59,.12)}
   .tgl{background:var(--bg2);border:1px solid var(--line);color:var(--txt);width:38px;height:38px;border-radius:10px;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;font-size:1.05rem}
   .tgl:hover{border-color:var(--amb)}
-  .btn{display:inline-block;background:var(--amb);color:#0a0a14;font-weight:600;padding:.6em 1.05em;border-radius:10px;font-family:Sora}
+  .btn{display:inline-block;background:var(--amb);color:#1a1206;font-weight:600;padding:.6em 1.05em;border-radius:10px;font-family:Sora}
   .btn.ghost{background:transparent;color:var(--txt);border:1px solid var(--line)}
   @media(max-width:760px){nav .links a.sec{display:none}}
   @media(max-width:520px){nav .wrap{gap:8px;padding:8px 14px;height:auto;flex-wrap:wrap} nav .links{gap:8px;margin-left:0;width:100%;justify-content:space-between} nav .btn{padding:.45em .7em;font-size:.82rem} .tgl{width:34px;height:34px}}
@@ -83,7 +82,7 @@
   .step{display:grid;grid-template-columns:46px minmax(0,1fr);gap:16px;margin-bottom:26px}
   .step>div,.card{min-width:0}
   p code,li code,td code{overflow-wrap:anywhere}
-  .step .b{width:46px;height:46px;border-radius:12px;background:var(--amb);color:#0a0a14;font-family:Sora;font-weight:800;font-size:1.25rem;display:flex;align-items:center;justify-content:center}
+  .step .b{width:46px;height:46px;border-radius:12px;background:var(--amb);color:#1a1206;font-family:Sora;font-weight:800;font-size:1.25rem;display:flex;align-items:center;justify-content:center}
   .step h3{font-size:1.12rem;margin-bottom:.3em}
   .step p{color:var(--mut);margin:.2em 0 .7em}
   .ex{display:grid;grid-template-columns:1fr 1fr;gap:18px}
@@ -99,152 +98,151 @@
   footer{padding:46px 0;text-align:center;color:var(--mut);font-size:.9rem}
   .pill{display:inline-block;border:1px solid var(--line);border-radius:999px;padding:.3em .8em;font-size:.78rem;color:var(--mut);margin:0 4px}
 </style>
-<link href="https://linnoff88-dev.github.io/arckhe-curiosidade-viral/" hreflang="pt-BR" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-curiosidade-viral/" hreflang="en" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-curiosidade-viral/" hreflang="es" rel="alternate"/>  <meta name="viewport" content="width=device-width, initial-scale=1">
-</head>
+<link href="https://inematds.github.io/curiosidade-viral/guia/" hreflang="pt-BR" rel="alternate"/><link href="https://inematds.github.io/curiosidade-viral/guia/en/" hreflang="en" rel="alternate"/><link href="https://inematds.github.io/curiosidade-viral/guia/es/" hreflang="es" rel="alternate"/></head>
 <body>
 <nav><div class="wrap">
-<a class="brand" href="#top"><span class="emoji">ê°Å¸Â§Å </span> curiosidade-viral</a>
+<a class="brand" href="#top"><span class="emoji">🧊</span> curiosidade-viral</a>
 <span class="sep">|</span>
 <span class="clubpro">
-<a class="ARCKHÉ" href="https://linnoff88-dev.github.io/arckhe-ai/" rel="noopener" target="_blank">ARCKHÉ AI</a>
+<a class="inema" href="https://linnoff88-dev.github.io/arckhe-curiosidade-viral" rel="noopener" target="_blank">ARCKHÉ AI.CLUB</a>
 <span class="sep">-</span>
-<a class="pro" href="https://linnoff88-dev.github.io/arckhe-ai/" rel="noopener" target="_blank">PRO</a>
+<a class="pro" href="https://linnoff88-dev.github.io/arckhe-curiosidade-viral" rel="noopener" target="_blank">PRO</a>
 </span>
 <div class="links">
-<a class="sec" href="#oque">O que êÂ©</a>
+<a class="sec" href="#oque">O que é</a>
 <a class="sec" href="#fluxo">Como funciona</a>
 <a class="sec" href="#guia">Guia de uso</a>
 <a class="sec" href="#agentes">Agentes</a>
-<a class="sec" href="#licoes">LiêÂ§êÂµes</a>
+<a class="sec" href="#licoes">Lições</a>
 <span class="lang"><a class="on" href="./">PT</a><a href="en/">EN</a><a href="es/">ES</a></span>
-<button aria-label="Alternar tema" class="tgl" id="themeToggle" title="Alternar tema">ê°Å¸Åâ¢</button>
-<a class="btn" href="https://github.com/linnoff88-dev/arckhe-curiosidade-viral" rel="noopener" target="_blank">GitHub</a>
+<button aria-label="Alternar tema" class="tgl" id="themeToggle" title="Alternar tema">🌙</button>
+<a class="btn" href="https://github.com/inematds/curiosidade-viral" rel="noopener" target="_blank">GitHub</a>
 </div>
 </div></nav>
 <header class="hero" id="top">
 <div class="glow"></div>
 <div class="wrap">
 <div>
-<span class="chip">Kit grêÂ¡tis êÂ· reel sem rosto êÂ· agentes que sêÂ³ propêÂµem</span>
+<span class="chip">Kit grátis · reel sem rosto · agentes que só propõem</span>
 <h1>Reels de curiosidade que a IA faz. E o modelo que faz a view <span class="amb">valer</span>.</h1>
-<p class="lead">VocêÂª dêÂ¡ a pergunta ("por que a geladeira esquenta a cozinha?"). A IA pesquisa com fonte, escreve 4 ganchos, mostra o storyboard e sêÂ³ depois grava a voz e monta o vêÂ­deo. Dois agentes cuidam da conta e dos anêÂºncios, sem gastar nada sem o seu OK. NêÂ£o precisa de placa de vêÂ­deo: sem ela, o reel sai com legenda e mêÂºsica.</p>
+<p class="lead">Você dá a pergunta ("por que a geladeira esquenta a cozinha?"). A IA pesquisa com fonte, escreve 4 ganchos, mostra o storyboard e só depois grava a voz e monta o vídeo. Dois agentes cuidam da conta e dos anúncios, sem gastar nada sem o seu OK. Não precisa de placa de vídeo: sem ela, o reel sai com legenda e música.</p>
 <div class="cta">
-<a class="btn" href="#guia">ComeêÂ§ar o guia</a>
-<a class="btn ghost" href="https://github.com/linnoff88-dev/arckhe-curiosidade-viral" rel="noopener" target="_blank">Ver no GitHub</a>
-<a class="btn ghost" href="https://linnoff88-dev.github.io/arckhe-curiosidade-viral/" ao vêÂ­deo</a>
+<a class="btn" href="#guia">Começar o guia</a>
+<a class="btn ghost" href="https://github.com/inematds/curiosidade-viral" rel="noopener" target="_blank">Ver no GitHub</a>
+<a class="btn ghost" href="https://inematds.github.io/curiosidade-viral/videos/">Assistir ao vídeo</a>
 </div>
 </div>
-<figure><img alt="Banner: Curiosidade viral ê¢â¬â reels sem rosto feitos por IA" src="../capa/capa.png"/></figure>
+<figure><img alt="Banner: Curiosidade viral — reels sem rosto feitos por IA" src="assets/banner.jpg"/></figure>
 </div>
 </header>
 <section class="resumo" id="resumo"><div class="wrap">
 <span class="chip">Em resumo</span>
-<p>O curiosidade-viral êÂ© um kit (uma "skill" para o Claude Code ou o Codex) que faz reels verticais de curiosidade sem aparecer ninguêÂ©m: uma voz explica e a tela mostra, de perto, um objeto do dia a dia. Serve para quem quer criar uma conta de conteêÂºdo curto sem gravar e sem editar. O kit confere o gancho antes de gastar, pede a sua aprovaêÂ§êÂ£o num storyboard, grava a voz no seu computador e monta o vêÂ­deo em cêÂ³digo. Traz tambêÂ©m dois agentes que leem mensagens e nêÂºmeros de anêÂºncios e sêÂ³ propêÂµem. Precisa de Node.js, ffmpeg, Python e o Claude Code ou o Codex.</p>
+<p>O curiosidade-viral é um kit (uma "skill" para o Claude Code ou o Codex) que faz reels verticais de curiosidade sem aparecer ninguém: uma voz explica e a tela mostra, de perto, um objeto do dia a dia. Serve para quem quer criar uma conta de conteúdo curto sem gravar e sem editar. O kit confere o gancho antes de gastar, pede a sua aprovação num storyboard, grava a voz no seu computador e monta o vídeo em código. Traz também dois agentes que leem mensagens e números de anúncios e só propõem. Precisa de Node.js, ffmpeg, Python e o Claude Code ou o Codex.</p>
 </div></section>
 <section id="oque"><div class="wrap">
-<span class="chip">O que êÂ©</span>
-<h2>Viralizar virou a parte fêÂ¡cil. O kit cuida das duas partes.</h2>
-<p class="sub">Num experimento real de uma semana, uma conta que comeêÂ§ou do zero teve um reel com mais de 4 milhêÂµes de visualizaêÂ§êÂµes e chegou a cerca de 19 mil seguidores. O que fez diferenêÂ§a depois foi o modelo: o que oferecer, como medir e quem decide.</p>
-<figure style="margin:0 0 26px;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 80px -30px #000"><img alt="As peêÂ§as do kit: gancho com 5 testes, storyboard, voz local, agente da conta, agente dos anêÂºncios, link por reel" loading="lazy" src="assets/../capa/capa.png" style="width:100%;display:block"/></figure>
+<span class="chip">O que é</span>
+<h2>Viralizar virou a parte fácil. O kit cuida das duas partes.</h2>
+<p class="sub">Num experimento real de uma semana, uma conta que começou do zero teve um reel com mais de 4 milhões de visualizações e chegou a cerca de 19 mil seguidores. O que fez diferença depois foi o modelo: o que oferecer, como medir e quem decide.</p>
+<figure style="margin:0 0 26px;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 80px -30px #000"><img alt="As peças do kit: gancho com 5 testes, storyboard, voz local, agente da conta, agente dos anúncios, link por reel" loading="lazy" src="assets/banner-grade.jpg" style="width:100%;display:block"/></figure>
 <div class="grid g3">
-<div class="card"><h3>ê°Å¸Å½Â£ Gancho que passa em 5 testes</h3><p>O estranho vem primeiro, êÂ© algo da pessoa, deixa uma pergunta, entende de primeira e funciona sem som. VocêÂª escreve 4 e compara de dois em dois.</p></div>
-<div class="card"><h3>ê°Å¸ââê¯Â¸Â Storyboard antes de gastar</h3><p>Uma ficha por cena com esboêÂ§o, frases, tempo e o que se vêÂª. Voz, imagens e render sêÂ³ comeêÂ§am depois do seu "pode fazer".</p></div>
-<div class="card"><h3>ê°Å¸Â¤Â Dois agentes que sêÂ³ propêÂµem</h3><p>Curio separa as mensagens e prepara as respostas. Clic lêÂª os anêÂºncios e propêÂµe cortar ou subir, com as 4 regras escritas em cêÂ³digo.</p></div>
+<div class="card"><h3>🎣 Gancho que passa em 5 testes</h3><p>O estranho vem primeiro, é algo da pessoa, deixa uma pergunta, entende de primeira e funciona sem som. Você escreve 4 e compara de dois em dois.</p></div>
+<div class="card"><h3>🗂️ Storyboard antes de gastar</h3><p>Uma ficha por cena com esboço, frases, tempo e o que se vê. Voz, imagens e render só começam depois do seu "pode fazer".</p></div>
+<div class="card"><h3>🤝 Dois agentes que só propõem</h3><p>Curio separa as mensagens e prepara as respostas. Clic lê os anúncios e propõe cortar ou subir, com as 4 regras escritas em código.</p></div>
 </div>
 </div></section>
 <section id="fluxo"><div class="wrap">
 <span class="chip">Como funciona</span>
-<h2>Da pergunta ao reel, com uma parada sêÂ³</h2>
-<p class="sub">A parada êÂ© o storyboard. Antes dele nada custa; depois dele o resto êÂ© script.</p>
+<h2>Da pergunta ao reel, com uma parada só</h2>
+<p class="sub">A parada é o storyboard. Antes dele nada custa; depois dele o resto é script.</p>
 <div class="flow">
-<span>Pergunta</span><span class="arr">ê¢â â</span>
-<span>Fatos com fonte</span><span class="arr">ê¢â â</span>
-<span>4 ganchos</span><span class="arr">ê¢â â</span>
-<span>Verificador</span><span class="arr">ê¢â â</span>
-<span>Storyboard ê¢Åâ¹</span><span class="arr">ê¢â â</span>
-<span>Voz local</span><span class="arr">ê¢â â</span>
-<span>Imagens + cenas</span><span class="arr">ê¢â â</span>
-<span>Render</span><span class="arr">ê¢â â</span>
-<span>Postar êÂ  mêÂ£o</span>
+<span>Pergunta</span><span class="arr">→</span>
+<span>Fatos com fonte</span><span class="arr">→</span>
+<span>4 ganchos</span><span class="arr">→</span>
+<span>Verificador</span><span class="arr">→</span>
+<span>Storyboard ✋</span><span class="arr">→</span>
+<span>Voz local</span><span class="arr">→</span>
+<span>Imagens + cenas</span><span class="arr">→</span>
+<span>Render</span><span class="arr">→</span>
+<span>Postar à mão</span>
 </div>
 <div class="grid g3" style="margin-top:26px">
 <div class="card"><h3>A coisa sempre na tela</h3><p>O objeto do gancho aparece grande em quase toda cena. Primeiro como a pessoa conhece, depois por dentro.</p></div>
-<div class="card"><h3>O invisêÂ­vel desenhado</h3><p>Calor, forêÂ§a, corrente: desenhados por cima do real, numa cor sêÂ³. O errado em vermelho. NêÂºmero com a fonte em cinza.</p></div>
-<div class="card"><h3>O fecho se vêÂª</h3><p>A cêÂ¢mera recua atêÂ© o reel virar um celular e um dedo toca "Enviar". A legenda fica em cima, longe dos botêÂµes da rede.</p></div>
+<div class="card"><h3>O invisível desenhado</h3><p>Calor, força, corrente: desenhados por cima do real, numa cor só. O errado em vermelho. Número com a fonte em cinza.</p></div>
+<div class="card"><h3>O fecho se vê</h3><p>A câmera recua até o reel virar um celular e um dedo toca "Enviar". A legenda fica em cima, longe dos botões da rede.</p></div>
 </div>
 </div></section>
 <section id="pre"><div class="wrap">
-<span class="chip">PrêÂ©-requisitos</span>
+<span class="chip">Pré-requisitos</span>
 <h2>O que precisa estar instalado</h2>
 <p class="sub">Nada aqui chama API paga. A voz roda no seu computador.</p>
 <div class="grid g3">
-<div class="card"><h3>Node.js 22+ e ffmpeg</h3><p>O render usa o HyperFrames (baixa sozinho na 1êÂª vez).</p><pre><span class="k">node</span> --version
+<div class="card"><h3>Node.js 22+ e ffmpeg</h3><p>O render usa o HyperFrames (baixa sozinho na 1ª vez).</p><pre><span class="k">node</span> --version
 <span class="k">ffmpeg</span> -version</pre></div>
-<div class="card"><h3>Python 3 com numpy</h3><p>Para o verificador, o storyboard, os agentes e a mêÂºsica em cêÂ³digo. No Ubuntu/Debian novos o <code>pip</code> do sistema êÂ© bloqueado: use o pacote do sistema.</p><pre><span class="k">sudo apt install</span> python3-numpy
+<div class="card"><h3>Python 3 com numpy</h3><p>Para o verificador, o storyboard, os agentes e a música em código. No Ubuntu/Debian novos o <code>pip</code> do sistema é bloqueado: use o pacote do sistema.</p><pre><span class="k">sudo apt install</span> python3-numpy
 <span class="c"># no Mac: python3 -m pip install numpy</span></pre></div>
-<div class="card"><h3>Claude Code ou Codex</h3><p>Escreve fatos, ganchos, roteiro e cenas. êâ° quem "usa" a skill: as instruêÂ§êÂµes que o kit dêÂ¡ êÂ  IA.</p><pre><span class="k">claude</span>   <span class="c"># ou: codex</span></pre></div>
-<div class="card"><h3>Voz local (opcional, precisa de GPU)</h3><p>O <code>voz.py</code> usa o Chatterbox (clona a sua voz a partir de 10ê¢â¬â20 s de êÂ¡udio) e o Whisper (marca o tempo de cada palavra), rodando numa placa de vêÂ­deo NVIDIA. Diga onde estêÂ£o com as variêÂ¡veis abaixo. O worker de voz vem do <a href="https://github.com/linnoff88-dev/ARCKHÉvox" target="_blank" rel="noopener">ARCKHÉvox</a> (grêÂ¡tis): clone e siga o README dele. Sem GPU? Pule a voz: o reel sai com legenda e mêÂºsica (<code>montar.py --sem-voz</code>).</p><pre><span class="k">export</span> CHATTERBOX_PYTHON=<span class="s">~/miniconda3/envs/chatterbox/bin/python3</span>
-<span class="k">export</span> ARCKHÉVOX_DIR=<span class="s">~/ARCKHÉvox</span>   <span class="c"># pasta com venv e Whisper: git clone https://github.com/linnoff88-dev/ARCKHÉvox</span>
-<span class="k">export</span> VC_VOZ=<span class="s">~/minha-voz.wav</span>   <span class="c"># obrigatêÂ³rio: a SUA voz (senêÂ£o ele procura a voz padrêÂ£o do autor)</span></pre></div>
+<div class="card"><h3>Claude Code ou Codex</h3><p>Escreve fatos, ganchos, roteiro e cenas. É quem "usa" a skill: as instruções que o kit dá à IA.</p><pre><span class="k">claude</span>   <span class="c"># ou: codex</span></pre></div>
+<div class="card"><h3>Voz local (opcional, precisa de GPU)</h3><p>O <code>voz.py</code> usa o Chatterbox (clona a sua voz a partir de 10–20 s de áudio) e o Whisper (marca o tempo de cada palavra), rodando numa placa de vídeo NVIDIA. Diga onde estão com as variáveis abaixo. O worker de voz vem do <a href="https://github.com/inematds/inemavox" target="_blank" rel="noopener">inemavox</a> (grátis): clone e siga o README dele. Sem GPU? Pule a voz: o reel sai com legenda e música (<code>montar.py --sem-voz</code>).</p><pre><span class="k">export</span> CHATTERBOX_PYTHON=<span class="s">~/miniconda3/envs/chatterbox/bin/python3</span>
+<span class="k">export</span> ARCKHÉ AIVOX_DIR=<span class="s">~/inemavox</span>   <span class="c"># pasta com venv e Whisper: git clone https://github.com/inematds/inemavox</span>
+<span class="k">export</span> VC_VOZ=<span class="s">~/minha-voz.wav</span>   <span class="c"># obrigatório: a SUA voz (senão ele procura a voz padrão do autor)</span></pre></div>
 </div>
 </div></section>
 <section id="guia"><div class="wrap">
-<span class="chip">Guia de uso êÂ· passo a passo</span>
+<span class="chip">Guia de uso · passo a passo</span>
 <h2>Seu primeiro reel</h2>
-<p class="sub">Rode na pasta do kit. Os passos 3, 4, 8 e 9 vocêÂª pede ao Claude Code ou ao Codex; o resto êÂ© comando.</p>
+<p class="sub">Rode na pasta do kit. Os passos 3, 4, 8 e 9 você pede ao Claude Code ou ao Codex; o resto é comando.</p>
 <div class="step"><div class="b">1</div><div>
 <h3>Instale</h3>
-<p>Liga a skill no Claude Code e no Codex, roda os testes e cria o seu <code>preferencias.md</code> (pêÂºblico e fecho).</p>
-<pre><span class="k">git clone</span> <span class="s">https://github.com/linnoff88-dev/arckhe-curiosidade-viral.git</span>
+<p>Liga a skill no Claude Code e no Codex, roda os testes e cria o seu <code>preferencias.md</code> (público e fecho).</p>
+<pre><span class="k">git clone</span> <span class="s">https://github.com/inematds/curiosidade-viral.git</span>
 <span class="k">cd</span> curiosidade-viral
 <span class="k">bash</span> instalar.sh</pre>
 </div></div>
 <div class="step"><div class="b">2</div><div>
 <h3>Crie a pasta do reel</h3>
 <p>Um nome curto e a pergunta. Sai <code>exemplos/&lt;nome&gt;/</code> com <code>roteiro.json</code>, <code>fatos.md</code> e <code>pie.txt</code> para preencher.</p>
-<pre><span class="k">python3</span> ferramentas/novo.py chuveiro <span class="s">"por que o chuveiro fica frio quando alguêÂ©m abre a torneira?"</span> --duracao 30</pre>
+<pre><span class="k">python3</span> ferramentas/novo.py chuveiro <span class="s">"por que o chuveiro fica frio quando alguém abre a torneira?"</span> --duracao 30</pre>
 </div></div>
 <div class="step"><div class="b">3</div><div>
 <h3>Fatos primeiro</h3>
-<p>PeêÂ§a êÂ  IA: "preencha o fatos.md com fonte". Cada nêÂºmero com valor, a frase exata, o link e a data. Sem fonte, fica de fora.</p>
+<p>Peça à IA: "preencha o fatos.md com fonte". Cada número com valor, a frase exata, o link e a data. Sem fonte, fica de fora.</p>
 <pre><span class="c"># no Claude Code, dentro da pasta do kit:</span>
 <span class="c">faz o fatos.md do exemplos/chuveiro seguindo o SKILL.md</span></pre>
 </div></div>
 <div class="step"><div class="b">4</div><div>
 <h3>4 ganchos e o roteiro</h3>
-<p>A IA escreve 4 ganchos, cada um de uma forma (contrêÂ¡rio, objeto, nêÂºmero, pessoal, pergunta), o roteiro em laêÂ§o de curiosidade e as cenas. As regras estêÂ£o em <code>metodo/gancho.md</code> e <code>metodo/roteiro.md</code>.</p>
+<p>A IA escreve 4 ganchos, cada um de uma forma (contrário, objeto, número, pessoal, pergunta), o roteiro em laço de curiosidade e as cenas. As regras estão em <code>metodo/gancho.md</code> e <code>metodo/roteiro.md</code>.</p>
 <pre><span class="c">escreve os 4 ganchos e o roteiro do exemplos/chuveiro</span></pre>
 </div></div>
 <div class="step"><div class="b">5</div><div>
 <h3>Rode o verificador</h3>
-<p>Acusa comeêÂ§o com data ou "segundo um estudo", tom de notêÂ­cia, "eu/meu canal", ganchos com a mesma forma, nêÂºmero sem fonte, duraêÂ§êÂ£o passando, fecho faltando, hashtag no post.</p>
+<p>Acusa começo com data ou "segundo um estudo", tom de notícia, "eu/meu canal", ganchos com a mesma forma, número sem fonte, duração passando, fecho faltando, hashtag no post.</p>
 <pre><span class="k">python3</span> ferramentas/gancho_check.py exemplos/chuveiro   <span class="c"># OK = 0 erro</span></pre>
-<p>Logo depois do passo 2 ele acusa vêÂ¡rios erros (estêÂ¡ tudo vazio): êÂ© o esperado. Rode de novo depois do passo 4.</p>
+<p>Logo depois do passo 2 ele acusa vários erros (está tudo vazio): é o esperado. Rode de novo depois do passo 4.</p>
 </div></div>
 <div class="step"><div class="b">6</div><div>
 <h3>Aprove o storyboard</h3>
-<p>A êÂºnica parada. Uma ficha por cena com esboêÂ§o, frases (chave destacada), tempo, entrada e som; no topo, o gancho e os 3 de reserva. Aprove, mude uma cena ou troque o gancho.</p>
+<p>A única parada. Uma ficha por cena com esboço, frases (chave destacada), tempo, entrada e som; no topo, o gancho e os 3 de reserva. Aprove, mude uma cena ou troque o gancho.</p>
 <pre><span class="k">python3</span> ferramentas/storyboard.py exemplos/chuveiro --abrir</pre>
 </div></div>
 <div class="step"><div class="b">7</div><div>
-<h3>Voz local, presa êÂ  palavra</h3>
+<h3>Voz local, presa à palavra</h3>
 <p>Grava cada frase e marca o segundo de cada palavra, para a tela mudar na palavra certa.</p>
-<pre><span class="k">python3</span> ferramentas/voz.py --projeto exemplos/chuveiro exemplos/chuveiro/roteiro.json --simular   <span class="c"># sêÂ³ mostra o que vai gravar</span>
+<pre><span class="k">python3</span> ferramentas/voz.py --projeto exemplos/chuveiro exemplos/chuveiro/roteiro.json --simular   <span class="c"># só mostra o que vai gravar</span>
 <span class="k">python3</span> ferramentas/voz.py --projeto exemplos/chuveiro exemplos/chuveiro/roteiro.json</pre>
 </div></div>
 <div class="step"><div class="b">8</div><div>
 <h3>Imagens e cenas</h3>
-<p>3 a 5 fotos da MESMA coisa: tire com o celular (de frente, aberta, por trêÂ¡s, de perto), com luz neutra e sem texto, e ponha em <code>exemplos/chuveiro/media/</code>. Quem tem o Codex pode pedir que ele gere as fotos. A IA monta a pêÂ¡gina do reel copiando o exemplo da geladeira.</p>
+<p>3 a 5 fotos da MESMA coisa: tire com o celular (de frente, aberta, por trás, de perto), com luz neutra e sem texto, e ponha em <code>exemplos/chuveiro/media/</code>. Quem tem o Codex pode pedir que ele gere as fotos. A IA monta a página do reel copiando o exemplo da geladeira.</p>
 <pre><span class="c">monta as cenas do exemplos/chuveiro a partir do exemplos/geladeira</span></pre>
 </div></div>
 <div class="step"><div class="b">9</div><div>
-<h3>RelêÂ³gio, mêÂºsica e render</h3>
+<h3>Relógio, música e render</h3>
 <p>Escolha um dos dois caminhos. Antes do render (uns 5 minutos), tire quadros parados e olhe cada cena.</p>
 <pre><span class="c"># A) COM voz gravada no passo 7 (GPU)</span>
 <span class="k">python3</span> ferramentas/montar.py --projeto exemplos/chuveiro
 <span class="k">python3</span> ferramentas/mezcla.py --projeto exemplos/chuveiro --id chuveiro --musica tranquila
 <span class="k">python3</span> ferramentas/preparar.py --projeto exemplos/chuveiro</pre>
-<pre><span class="c"># B) SEM voz (sem GPU): legenda + mêÂºsica, a duraêÂ§êÂ£o sai do texto</span>
+<pre><span class="c"># B) SEM voz (sem GPU): legenda + música, a duração sai do texto</span>
 <span class="k">python3</span> ferramentas/montar.py --projeto exemplos/chuveiro --sem-voz
 <span class="k">python3</span> ferramentas/mezcla.py --projeto exemplos/chuveiro --id chuveiro --musica tranquila
 <span class="k">python3</span> ferramentas/preparar.py --projeto exemplos/chuveiro</pre>
@@ -256,45 +254,45 @@
 <span class="k">cd</span> ../..   <span class="c"># volta para a pasta do kit</span></pre>
 </div></div>
 <div class="step"><div class="b">10</div><div>
-<h3>Link etiquetado e post êÂ  mêÂ£o</h3>
-<p>Um link por reel, para saber o que trouxe cada pessoa. Poste pelo celular: no caso real, o post automêÂ¡tico derrubou o alcance.</p>
+<h3>Link etiquetado e post à mão</h3>
+<p>Um link por reel, para saber o que trouxe cada pessoa. Poste pelo celular: no caso real, o post automático derrubou o alcance.</p>
 <pre><span class="k">python3</span> agentes/link.py <span class="s">https://seu-site.com</span> --conta minhaconta --onde reel --reel chuveiro</pre>
 </div></div>
 </div></section>
 <section id="agentes"><div class="wrap">
 <span class="chip">Os dois agentes</span>
-<h2>Eles propêÂµem. VocêÂª decide.</h2>
-<p class="sub">As regras estêÂ£o no cêÂ³digo, nêÂ£o sêÂ³ no prompt: o agente nêÂ£o consegue esquecer uma delas. Fichas para colar no seu agente: <code>agentes/curio.md</code> e <code>agentes/clic.md</code>.</p>
+<h2>Eles propõem. Você decide.</h2>
+<p class="sub">As regras estão no código, não só no prompt: o agente não consegue esquecer uma delas. Fichas para colar no seu agente: <code>agentes/curio.md</code> e <code>agentes/clic.md</code>.</p>
 <div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(290px,1fr))">
-<div class="card"><h3>ê°Å¸âÂ¬ Curio ê¢â¬â a conta</h3><p>Separa DMs e comentêÂ¡rios: "como faz?" ganha resposta pronta com o link; queixa, reembolso e marca vêÂ£o para vocêÂª; elogio, curtir. SêÂ³ avisa quando hêÂ¡ novidade. O script nêÂ£o envia nada: vocêÂª copia e envia, ou liga a ficha <code>agentes/curio.md</code> a um agente seu.</p>
+<div class="card"><h3>💬 Curio — a conta</h3><p>Separa DMs e comentários: "como faz?" ganha resposta pronta com o link; queixa, reembolso e marca vão para você; elogio, curtir. Só avisa quando há novidade. O script não envia nada: você copia e envia, ou liga a ficha <code>agentes/curio.md</code> a um agente seu.</p>
 <pre><span class="k">python3</span> agentes/curio_triagem.py agentes/exemplos/mensagens.json \
   --link <span class="s">"https://seu-site.com/?utm_medium=dm"</span> --estado curio.json</pre></div>
-<div class="card"><h3>ê°Å¸âË Clic ê¢â¬â os anêÂºncios</h3><p>1. sem OK nêÂ£o gasta êÂ· 2. teto por dia êÂ· 3. sêÂ³ sobe com retorno de 1,5 vez ou mais êÂ· 4. corta rêÂ¡pido o que nêÂ£o vende. E dois alarmes: mediêÂ§êÂ£o quebrada e verba espalhada.</p>
+<div class="card"><h3>📈 Clic — os anúncios</h3><p>1. sem OK não gasta · 2. teto por dia · 3. só sobe com retorno de 1,5 vez ou mais · 4. corta rápido o que não vende. E dois alarmes: medição quebrada e verba espalhada.</p>
 <pre><span class="k">python3</span> agentes/clic_regras.py agentes/exemplos/metricas.json</pre></div>
 </div>
-<h3 style="margin-top:22px">De onde vêÂªm os dados</h3>
-<p>Os agentes nêÂ£o entram na sua conta: vocêÂª (ou a ferramenta que vocêÂª jêÂ¡ usa) exporta os dados para dois arquivos simples. O kit traz os dois de exemplo em <code>agentes/exemplos/</code>.</p>
+<h3 style="margin-top:22px">De onde vêm os dados</h3>
+<p>Os agentes não entram na sua conta: você (ou a ferramenta que você já usa) exporta os dados para dois arquivos simples. O kit traz os dois de exemplo em <code>agentes/exemplos/</code>.</p>
 <div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(290px,1fr))">
-<div class="card"><h3>mensagens.json (Curio)</h3><p>As DMs e os comentêÂ¡rios novos, copiados êÂ  mêÂ£o ou exportados da rede.</p><pre>[{"id": "d1", "de": "@marina", "onde": "dm",
-  "texto": "Como vocêÂª faz esses vêÂ­deos?"}]</pre></div>
-<div class="card"><h3>metricas.json (Clic)</h3><p>Do gerenciador de anêÂºncios (gasto, orêÂ§amento) e da sua loja (vendas, receita), na mesma moeda.</p><pre>{"config": {"teto_dia": 150, "retorno_min": 1.5},
+<div class="card"><h3>mensagens.json (Curio)</h3><p>As DMs e os comentários novos, copiados à mão ou exportados da rede.</p><pre>[{"id": "d1", "de": "@marina", "onde": "dm",
+  "texto": "Como você faz esses vídeos?"}]</pre></div>
+<div class="card"><h3>metricas.json (Clic)</h3><p>Do gerenciador de anúncios (gasto, orçamento) e da sua loja (vendas, receita), na mesma moeda.</p><pre>{"config": {"teto_dia": 150, "retorno_min": 1.5},
  "medicao_ok": true, "compradores_excluidos": true,
  "anuncios": [{"id": "geladeira-h1", "orcamento_dia": 40,
    "gasto": 82, "vendas": 4, "receita": 178}]}</pre></div>
 </div>
-<pre style="margin-top:18px"><span class="c"># saêÂ­da do Clic com o exemplo do kit (as ferramentas respondem em portuguêÂªs)</span>
-Clic êÂ· proposta de anêÂºncios (nada muda sem o seu OK)
-ê¢Å¡Â  Quem jêÂ¡ comprou ainda vêÂª o anêÂºncio: exclua os compradores do pêÂºblico.
-  SUBIR    geladeira-h1: 40 ê¢â â 50/dia êÂ· retorno 2.17 ê¢â°Â¥ 1.5 com 4 venda(s)
-  CORTAR   geladeira-h2: 30 ê¢â â 0/dia êÂ· gastou 35 sem nenhuma venda (limite 30)
-  ê¢â Â» geladeira-h2: subir um anêÂºncio novo com outro gancho da reserva no lugar
-  REDUZIR  cebola-h1: 30 ê¢â â 15/dia êÂ· vende, mas devolve menos do que custa (retorno 0.72)
+<pre style="margin-top:18px"><span class="c"># saída do Clic com o exemplo do kit (as ferramentas respondem em português)</span>
+Clic · proposta de anúncios (nada muda sem o seu OK)
+⚠ Quem já comprou ainda vê o anúncio: exclua os compradores do público.
+  SUBIR    geladeira-h1: 40 → 50/dia · retorno 2.17 ≥ 1.5 com 4 venda(s)
+  CORTAR   geladeira-h2: 30 → 0/dia · gastou 35 sem nenhuma venda (limite 30)
+  ↻ geladeira-h2: subir um anúncio novo com outro gancho da reserva no lugar
+  REDUZIR  cebola-h1: 30 → 15/dia · vende, mas devolve menos do que custa (retorno 0.72)
 Total proposto: 85/dia (teto 150).</pre>
 </div></section>
 <section id="exemplos"><div class="wrap">
 <span class="chip">Exemplo</span>
 <h2>O reel da geladeira</h2>
-<p class="sub">O exemplo completo estêÂ¡ em <code>exemplos/geladeira/</code>: fatos com fonte, 4 ganchos e a escolha, roteiro, storyboard, voz, imagens e a pêÂ¡gina do reel. Para fazer o seu, copie esta pasta e troque o conteêÂºdo.</p>
+<p class="sub">O exemplo completo está em <code>exemplos/geladeira/</code>: fatos com fonte, 4 ganchos e a escolha, roteiro, storyboard, voz, imagens e a página do reel. Para fazer o seu, copie esta pasta e troque o conteúdo.</p>
 <div class="ex">
 <figure><img alt="Storyboard do reel da geladeira" loading="lazy" src="assets/ex1.jpg"/><figcaption>O storyboard: uma ficha por cena, aprovada antes de gastar.</figcaption></figure>
 <figure><video controls="" playsinline="" poster="assets/geladeira-poster.jpg" preload="none" src="assets/geladeira.mp4" style="width:100%;display:block;background:#000"></video><figcaption>O reel pronto (40 s): a geladeira na tela o tempo todo, o calor desenhado por cima, o fecho no celular.</figcaption></figure>
@@ -302,52 +300,52 @@ Total proposto: 85/dia (teto 150).</pre>
 </div></section>
 <section id="licoes"><div class="wrap">
 <span class="chip">O caso real</span>
-<h2>As 6 liêÂ§êÂµes de uma semana</h2>
-<p class="sub">NêÂºmeros de um experimento de uma semana, nêÂ£o promessa de resultado.</p>
+<h2>As 6 lições de uma semana</h2>
+<p class="sub">Números de um experimento de uma semana, não promessa de resultado.</p>
 <div class="grid g3">
-<div class="card"><h3>1. OfereêÂ§a o que vocêÂª jêÂ¡ ensina</h3><p>A pergunta que mais chegava era "como vocêÂª faz isso?". O que ofereceu foi justamente isso.</p></div>
-<div class="card"><h3>2. MeêÂ§a desde o primeiro minuto</h3><p>Num dia sem medir, 19 pessoas abriram o pagamento e nenhuma comprou. Sem mediêÂ§êÂ£o, nada sobe.</p></div>
-<div class="card"><h3>3. Concentre a verba</h3><p>Poucos anêÂºncios com verba devolveram cerca de 2 vezes o gasto; muitos com pouca verba, cerca de metade.</p></div>
-<div class="card"><h3>4. Etiquete cada link</h3><p>Venda que nêÂ£o sabe de onde veio nêÂ£o dêÂ¡ para repetir.</p></div>
-<div class="card"><h3>5. Automatize o atendimento, nêÂ£o as decisêÂµes</h3><p>Os agentes respondem e vigiam. O dinheiro, vocêÂª decide.</p></div>
-<div class="card"><h3>6. O orgêÂ¢nico tambêÂ©m vende</h3><p>A bio vendeu 7 vezes sem nenhum anêÂºncio.</p></div>
+<div class="card"><h3>1. Ofereça o que você já ensina</h3><p>A pergunta que mais chegava era "como você faz isso?". O que ofereceu foi justamente isso.</p></div>
+<div class="card"><h3>2. Meça desde o primeiro minuto</h3><p>Num dia sem medir, 19 pessoas abriram o pagamento e nenhuma comprou. Sem medição, nada sobe.</p></div>
+<div class="card"><h3>3. Concentre a verba</h3><p>Poucos anúncios com verba devolveram cerca de 2 vezes o gasto; muitos com pouca verba, cerca de metade.</p></div>
+<div class="card"><h3>4. Etiquete cada link</h3><p>Venda que não sabe de onde veio não dá para repetir.</p></div>
+<div class="card"><h3>5. Automatize o atendimento, não as decisões</h3><p>Os agentes respondem e vigiam. O dinheiro, você decide.</p></div>
+<div class="card"><h3>6. O orgânico também vende</h3><p>A bio vendeu 7 vezes sem nenhum anúncio.</p></div>
 </div>
 </div></section>
 <section id="termos"><div class="wrap">
 <span class="chip">Termos</span>
 <h2>Palavras que aparecem no guia</h2>
 <div class="grid g3">
-<div class="card"><h3>Skill</h3><p>Uma pasta de instruêÂ§êÂµes que o Claude Code ou o Codex segue para fazer uma tarefa. Aqui, fazer o reel.</p></div>
-<div class="card"><h3>Gancho</h3><p>A primeira frase e a primeira imagem do reel: o que faz alguêÂ©m parar de rolar.</p></div>
+<div class="card"><h3>Skill</h3><p>Uma pasta de instruções que o Claude Code ou o Codex segue para fazer uma tarefa. Aqui, fazer o reel.</p></div>
+<div class="card"><h3>Gancho</h3><p>A primeira frase e a primeira imagem do reel: o que faz alguém parar de rolar.</p></div>
 <div class="card"><h3>Storyboard</h3><p>O reel desenhado em fichas, cena por cena, antes de existir.</p></div>
-<div class="card"><h3>slug</h3><p>O nome curto da pasta do reel, sem espaêÂ§o nem acento (ex.: <code>chuveiro</code>).</p></div>
+<div class="card"><h3>slug</h3><p>O nome curto da pasta do reel, sem espaço nem acento (ex.: <code>chuveiro</code>).</p></div>
 <div class="card"><h3>pie.txt</h3><p>O texto que vai na legenda do post.</p></div>
-<div class="card"><h3>LaêÂ§o de curiosidade</h3><p>Cada frase responde a anterior e abre uma pergunta nova, atêÂ© a resposta final.</p></div>
-<div class="card"><h3>HyperFrames</h3><p>A ferramenta que transforma uma pêÂ¡gina web animada num vêÂ­deo MP4.</p></div>
-<div class="card"><h3>Retorno 1,5 vez</h3><p>Para cada 10 gastos no anêÂºncio, voltaram 15 em vendas.</p></div>
-<div class="card"><h3>Link etiquetado (UTM)</h3><p>O mesmo link com um final (<code>?utm_ê¢â¬Â¦</code>, o padrêÂ£o de marcaêÂ§êÂ£o de links) que diz de onde a pessoa veio: qual reel, a bio ou uma DM.</p></div>
+<div class="card"><h3>Laço de curiosidade</h3><p>Cada frase responde a anterior e abre uma pergunta nova, até a resposta final.</p></div>
+<div class="card"><h3>HyperFrames</h3><p>A ferramenta que transforma uma página web animada num vídeo MP4.</p></div>
+<div class="card"><h3>Retorno 1,5 vez</h3><p>Para cada 10 gastos no anúncio, voltaram 15 em vendas.</p></div>
+<div class="card"><h3>Link etiquetado (UTM)</h3><p>O mesmo link com um final (<code>?utm_…</code>, o padrão de marcação de links) que diz de onde a pessoa veio: qual reel, a bio ou uma DM.</p></div>
 <div class="card"><h3>DM</h3><p>Mensagem direta, no privado da rede social.</p></div>
-<div class="card"><h3>Gancho de reserva</h3><p>Os 3 ganchos que nêÂ£o foram escolhidos: servem para uma versêÂ£o B do mesmo reel ou para um anêÂºncio novo.</p></div>
-<div class="card"><h3>Teto do dia</h3><p>O mêÂ¡ximo que os anêÂºncios podem gastar por dia, somados, na moeda que vocêÂª usar no <code>metricas.json</code>.</p></div>
-<div class="card"><h3>Chatterbox e Whisper</h3><p>Programas grêÂ¡tis que rodam no seu computador: o Chatterbox fala com a sua voz; o Whisper ouve e marca o tempo de cada palavra.</p></div>
+<div class="card"><h3>Gancho de reserva</h3><p>Os 3 ganchos que não foram escolhidos: servem para uma versão B do mesmo reel ou para um anúncio novo.</p></div>
+<div class="card"><h3>Teto do dia</h3><p>O máximo que os anúncios podem gastar por dia, somados, na moeda que você usar no <code>metricas.json</code>.</p></div>
+<div class="card"><h3>Chatterbox e Whisper</h3><p>Programas grátis que rodam no seu computador: o Chatterbox fala com a sua voz; o Whisper ouve e marca o tempo de cada palavra.</p></div>
 </div>
 </div></section>
 <footer>
 <div class="wrap">
 <div class="pill">Claude Code / Codex</div><div class="pill">HyperFrames</div><div class="pill">voz local</div><div class="pill">Python</div>
-<p style="margin-top:18px">curiosidade-viral êÂ· kit grêÂ¡tis do ARCKHÉ, licenêÂ§a MIT êÂ·
-      <a href="https://github.com/linnoff88-dev/arckhe-curiosidade-viral">linnoff88-dev/curiosidade-viral</a> êÂ·
-      <a href="https://linnoff88-dev.github.io/arckhe-ai/">ARCKHÉ AI</a></p>
+<p style="margin-top:18px">curiosidade-viral · kit grátis do ARCKHÉ AI, licença MIT ·
+      <a href="https://github.com/inematds/curiosidade-viral">linnoff88-dev/curiosidade-viral</a> ·
+      <a href="https://linnoff88-dev.github.io/arckhe-curiosidade-viral">ARCKHÉ AI.CLUB</a></p>
 </div>
 </footer>
 <script>
   (function(){
     var KEY='curiosidade-viral-theme';
     var b=document.body, t=document.getElementById('themeToggle');
-    if(localStorage.getItem(KEY)==='light'){ b.classList.add('light'); t.textContent='ê¢Ëâ¬ê¯Â¸Â'; }
+    if(localStorage.getItem(KEY)==='light'){ b.classList.add('light'); t.textContent='☀️'; }
     t.addEventListener('click',function(){
       var light=b.classList.toggle('light');
-      t.textContent=light?'ê¢Ëâ¬ê¯Â¸Â':'ê°Å¸Åâ¢';
+      t.textContent=light?'☀️':'🌙';
       localStorage.setItem(KEY, light?'light':'dark');
     });
   })();

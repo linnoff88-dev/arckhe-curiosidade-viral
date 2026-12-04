@@ -1,6 +1,6 @@
-// Motor comum dos reels "E seê¢â¬Â¦?" ê¢â¬â tudo êÂ© funêÂ§êÂ£o do tempo (evento hf-seek do HyperFrames).
-// Duas aparêÂªncias dos mesmos objetos 3D: REAL (o mundo de hoje) e E-SE (planta têÂ©cnica escura),
-// misturadas por um êÂºnico nêÂºmero m (0 = real, 1 = e-se). Uma sêÂ³ cor quente: o amarelo ARCKHê, na coisa principal.
+// Motor comum dos reels "E se…?" — tudo é função do tempo (evento hf-seek do HyperFrames).
+// Duas aparências dos mesmos objetos 3D: REAL (o mundo de hoje) e E-SE (planta técnica escura),
+// misturadas por um único número m (0 = real, 1 = e-se). Uma só cor quente: o amarelo ARCKHê, na coisa principal.
 import * as THREE from 'three';
 import { TERRA } from './terra.js';
 
@@ -33,7 +33,7 @@ export function criarMundo(canvasId = 'world') {
   return { renderer, scene, camera };
 }
 
-// ------------------------------------------------------------- as duas aparêÂªncias
+// ------------------------------------------------------------- as duas aparências
 const morfos = [];
 export const ARESTA = new THREE.LineBasicMaterial({ color: COR.eseLinha, transparent: true, opacity: 0 });
 export function mat(real, ese = COR.eseFill, extra = {}) {
@@ -52,7 +52,7 @@ export function aparencia(m) {
   ARESTA.opacity = 0.85 * m;
 }
 
-// cêÂ©u em degradêÂª (uma esfera grande por dentro), tambêÂ©m com as duas aparêÂªncias
+// céu em degradê (uma esfera grande por dentro), também com as duas aparências
 export function ceu(scene, realTopo = 0x5fa8e6, realBase = 0xd8ecf7) {
   const u = {
     a1: { value: new THREE.Color(realTopo) }, a2: { value: new THREE.Color(realBase) },
@@ -98,13 +98,13 @@ export function globo(R = 3) {
   grupo.userData.set = (m) => { real.material.opacity = 1; ese.material.opacity = m; ese.visible = m > 0.001; };
   return grupo;
 }
-// posiêÂ§êÂ£o de (lat, lon) na superfêÂ­cie de uma esfera de raio R (mesma convenêÂ§êÂ£o da textura: lon 0 em +z)
+// posição de (lat, lon) na superfície de uma esfera de raio R (mesma convenção da textura: lon 0 em +z)
 export function noGlobo(lat, lon, R) {
   const la = lat * D2R, lo = lon * D2R;
   return v3(R * Math.cos(la) * Math.sin(lo), R * Math.sin(la), R * Math.cos(la) * Math.cos(lo));
 }
 
-// ------------------------------------------------------------- rêÂ³tulo 3D (sprite com texto)
+// ------------------------------------------------------------- rótulo 3D (sprite com texto)
 const rotulos = [];
 export function rotulo(texto, { cor = '#ffffff', tam = 40, fundo = 'rgba(12,12,16,0.72)', largura = 3 } = {}) {
   const c = document.createElement('canvas');
@@ -140,8 +140,8 @@ export function legenda(t, LEG, el = document.getElementById('leg')) {
   el.style.transform = `translate(-50%, ${(1 - k) * 14}px) scale(${0.94 + 0.06 * k})`;
 }
 
-// ------------------------------------------------------------- cartêÂµes e passos (DOM com data-de / data-ate)
-// data-de="poa" (inêÂ­cio da frase), "poa.fim", "poa+1.2", "b2.fim-0.3"; data-ate idem. Opacidade + subida suave.
+// ------------------------------------------------------------- cartões e passos (DOM com data-de / data-ate)
+// data-de="poa" (início da frase), "poa.fim", "poa+1.2", "b2.fim-0.3"; data-ate idem. Opacidade + subida suave.
 // data-larg="0>0.4167@poa+1.5; 0.4167>0.5@poa2+0.3" anima a largura (scaleX) de barras.
 function quando(spec, F, B) {
   if (/^[\d.]+$/.test(spec.trim())) return Number(spec);
@@ -168,7 +168,7 @@ export function cartoes(t, F, B) {
   }
 }
 
-// ------------------------------------------------------------- ligaêÂ§êÂ£o com o HyperFrames
+// ------------------------------------------------------------- ligação com o HyperFrames
 export function ligar(nome, renderAt, fontes = ['800 40px Sora', '700 40px "JetBrains Mono"', '900 40px Montserrat']) {
   window.addEventListener('hf-seek', (e) => renderAt(e.detail.time));
   window.__hf = window.__hf || {}; window.__hf.buildReady = window.__hf.buildReady || {};

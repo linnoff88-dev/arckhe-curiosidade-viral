@@ -1,6 +1,6 @@
 # curiosidade-viral
 
-[![Viral curiosity](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-curiosidade-viral/
+[![Viral curiosity](https://linnoff88-dev.github.io/arckhe-curiosidade-viral/guia/)](https://linnoff88-dev.github.io/arckhe-curiosidade-viral/
 
 **ðŸ‡§ðŸ‡· [Português](README.md) Â· ðŸ‡ºðŸ‡¸ [English](README.en.md) Â· ðŸ‡ªðŸ‡¸ [Espaê±ol](README.es.md)**
 
