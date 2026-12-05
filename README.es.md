@@ -1,6 +1,6 @@
 # curiosidade-viral
 
-[![Curiosidad viral](guia/assets/banner-es.jpg)](https://inematds.github.io/curiosidade-viral/guia/es/)
+[![Curiosidad viral](guia/assets/banner-es.jpg)](https://linnoff88-dev.github.io/arckhe-curiosidade-viral/guia/es/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -8,7 +8,7 @@
 
 curiosidade-viral es un kit (una "skill" para Claude Code o Codex) que crea reels verticales de curiosidades sin que nadie aparezca: una voz explica y la pantalla muestra de cerca un objeto cotidiano. Sirve para quien quiere crear una cuenta de contenido corto sin grabar ni editar. El kit verifica el gancho antes de gastar, pide tu aprobación para un storyboard, graba la voz en tu computadora y monta el video con código. También incluye dos agentes que leen mensajes y cifras de anuncios y solo proponen. Necesitas Node.js, ffmpeg, Python y Claude Code o Codex.
 
-📖 Guía completa: **https://inematds.github.io/curiosidade-viral/guia/es/**
+📖 Guía completa: **https://linnoff88-dev.github.io/arckhe-curiosidade-viral/guia/es/**
 
 🎬 Video: **https://www.youtube.com/watch?v=TvcCIu0Rysk** · Short: https://youtube.com/shorts/bozJZre8N6U
 
