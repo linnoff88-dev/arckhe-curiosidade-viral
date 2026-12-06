@@ -82,4 +82,4 @@ Nada de esto llama a una API de pago.
 
 Las cifras del caso corresponden a una semana y no son una promesa de resultados.
 
-Licencia MIT · ARCKHÉ AI · https://linnoff88-dev.github.io/arckhe-curiosidade-viral
+Licencia MIT · ARCKHÉ AI · https://linnoff88-dev.github.io/arckhe-curiosidade-viral/
