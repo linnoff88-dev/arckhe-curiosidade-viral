@@ -64,10 +64,10 @@ Os números são dele, de uma semana, e não são promessa de renda.
 - Planilha de medição diária: views, seguidores, salvamentos, envios; comparar post manual × agendado.
 
 **Fase 3 — os dois agentes (kit `conta-viral-agentes`)**
-- **Curio:** responde "como faz?" levando ao guia/linnoff88-dev.github.io/arckhe-curiosidade-viral, resumo 4×/dia no v3, repassa queixas.
+- **Curio:** responde "como faz?" levando ao guia/https://linnoff88-dev.github.io/arckhe-curiosidade-viral/arckhe-curiosidade-viral, resumo 4×/dia no v3, repassa queixas.
 - **Clic:** só lê métricas e **propõe** (cortar, subir, trocar), com as 4 regras escritas no código
   (sem OK não gasta, teto diário, só sobe com ROAS ≥ 1,5, corta rápido). Sem API de anúncios até o Nei autorizar.
-- Funil ARCKHÉ AI: o conteúdo é grátis → o "produto" é a entrada no linnoff88-dev.github.io/arckhe-curiosidade-viral / Telegram (link etiquetado por reel,
+- Funil ARCKHÉ AI: o conteúdo é grátis → o "produto" é a entrada no https://linnoff88-dev.github.io/arckhe-curiosidade-viral/arckhe-curiosidade-viral / Telegram (link etiquetado por reel,
   para saber qual vídeo trouxe a pessoa).
 
 **Fase 4 — conteúdo sobre o caso**

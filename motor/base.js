@@ -1,6 +1,6 @@
 // Motor comum dos reels "E se…?" — tudo é função do tempo (evento hf-seek do HyperFrames).
 // Duas aparências dos mesmos objetos 3D: REAL (o mundo de hoje) e E-SE (planta técnica escura),
-// misturadas por um único número m (0 = real, 1 = e-se). Uma só cor quente: o amarelo ARCKHê, na coisa principal.
+// misturadas por um único número m (0 = real, 1 = e-se). Uma só cor quente: o amarelo ARCKHÉ, na coisa principal.
 import * as THREE from 'three';
 import { TERRA } from './terra.js';
 

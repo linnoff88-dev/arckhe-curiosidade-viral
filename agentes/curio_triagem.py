@@ -24,7 +24,7 @@ CLASSES = [
     ("marca", r"parceria|publi\b|publipost|collab|patrocin|orcamento|orçamento|media ?kit|sou da marca|agencia|agência"),
     ("como_faz", r"como (voce|você|vc|tu)? ?(fez|faz|faco|faço|cria|criou)|qual (app|programa|ia|ferramenta|site)|"
                  r"me ensina|tutorial|passo a passo|link|onde (aprendo|compro|acho)|quero fazer|como se faz|ensina"),
-    ("elogio", r"incr[ií]vel|amei|top\b|sensacional|muito bom|que legal|perfeito|show\b|parab[eé]ns|ê°Å¸ËÂ|🔥|ê°Å¸âÂ"),
+    ("elogio", r"incr[ií]vel|amei|top\b|sensacional|muito bom|que legal|perfeito|show\b|parab[eé]ns|😍|🔥|👏"),
 ]
 PARA_DONO = {"reembolso", "queixa", "marca"}
 
@@ -96,7 +96,7 @@ def main():
     if not a or a[0] in ("-h", "--help", "--ajuda"):
         print(__doc__)
         sys.exit(0)
-    link = a[a.index("--link") + 1] if "--link" in a else "https://ARCKHê AI"
+    link = a[a.index("--link") + 1] if "--link" in a else "https://linnoff88-dev.github.io/arckhe-curiosidade-viral/arckhe-curiosidade-viral"
     est = Path(a[a.index("--estado") + 1]) if "--estado" in a else None
     vistos = json.loads(est.read_text())["vistos"] if est and est.exists() else []
     r = triar(json.load(open(a[0], encoding="utf-8")), link, vistos)

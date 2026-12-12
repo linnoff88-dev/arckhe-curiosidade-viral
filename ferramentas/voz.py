@@ -8,17 +8,17 @@ Uso:
 roteiro.json (as chaves em espanhol do formato antigo também valem: bloques, hueco_bloques, diccionario):
   {"id": "lancamento", "pausa": 0.2, "intervalo_blocos": 0.6,
    "voz": "nei",                                   (opcional: nome em VC_VOZES ou caminho .wav)
-   "dicionario": [["ARCKHê", "ARCKHê"]],             (opcional: tela → fala)
+   "dicionario": [["ARCKHÉ", "ARCKHÉ"]],             (opcional: tela → fala)
    "blocos": [{"id": "abertura", "frases": [{"id": "hook", "texto": "..."}]}]}
 
 Como funciona:
-  1. Cada frase vira uma fala no Chatterbox (ARCKHêvox, GPU) com a voz clonada (padrão: nei).
+  1. Cada frase vira uma fala no Chatterbox (ARCKHÉvox, GPU) com a voz clonada (padrão: nei).
   2. O Whisper large-v3 local ouve cada frase, mede a semelhança com o texto e dá o tempo de cada palavra.
      Frase abaixo de VC_SIM_MIN (0,80) é gerada de novo (até 2 vezes).
   3. Junta tudo com `pausa` entre frases e `intervalo_blocos` entre blocos.
 Saída em DIR/voz/<id>/: voz.wav (mono, 48 kHz), tiempos.json e tiempos.js (window.TIEMPOS) com bloques, frases e
 palabras — o formato que assets/voz-sync/engine.mjs lê.
-Variáveis: VC_VOZ · VC_VOZES (pasta das vozes) · VC_IDIOMA (pt) · VC_SIM_MIN · CHATTERBOX_PYTHON · ARCKHêVOX_DIR.
+Variáveis: VC_VOZ · VC_VOZES (pasta das vozes) · VC_IDIOMA (pt) · VC_SIM_MIN · CHATTERBOX_PYTHON · ARCKHÉVOX_DIR.
 """
 import argparse
 import hashlib
@@ -32,7 +32,7 @@ import sys
 
 HOME = pathlib.Path.home()
 AQUI = pathlib.Path(__file__).resolve().parent
-VOX = pathlib.Path(os.environ.get("ARCKHêVOX_DIR", HOME / "projetos/ARCKHêvox"))
+VOX = pathlib.Path(os.environ.get("ARCKHÉVOX_DIR", HOME / "projetos/ARCKHÉvox"))
 CB_PY = os.environ.get("CHATTERBOX_PYTHON", str(HOME / "miniconda3/envs/chatterbox/bin/python3"))
 VOX_PY = str(VOX / "venv/bin/python")
 VOZES = pathlib.Path(os.environ.get("VC_VOZES", HOME / "projetos/timesmkt3/media/voice-refs"))
@@ -42,7 +42,7 @@ SR = 48000
 
 # O que aparece na tela → o que a voz lê. O mais longo primeiro.
 DICIONARIO = [
-    (r"\bARCKHê\.CLUB\b", "ARCKHê Club"), (r"\bLLM\b", "éle éle ême"), (r"\bIA\b", "i a"), (r"\bAPI\b", "a pê i"), (r"\bMP4\b", "ême pê quatro"),
+    (r"\bARCKHÉ\.CLUB\b", "ARCKHÉ Club"), (r"\bLLM\b", "éle éle ême"), (r"\bIA\b", "i a"), (r"\bAPI\b", "a pê i"), (r"\bMP4\b", "ême pê quatro"),
     (r"\bHTML\b", "agá tê ême éle"), (r"\bSVG\b", "ésse vê gê"), (r"\bCRM\b", "cê érre ême"),
     (r"\bClaude Code\b", "Clód Côud"), (r"\bClaude\b", "Clód"), (r"\bGitHub\b", "guit rãb"),
     (r"/([a-z][\w-]*)", lambda m: "barra " + m.group(1).replace("-", " ")),
